@@ -1,0 +1,631 @@
+{
+  "schema_version": 1,
+  "purpose": "33来源形态与正式制作引用的施工关联；不是来源完成判定",
+  "source_route": "reports/scheme1-playability/33来源接入路线.md",
+  "production_entry": "game/scripts/map_f_dualcity_production.gd",
+  "prompt_pattern": "research/dispatch/<source_id首段>-MULTIVIEW-prompt.md",
+  "representation_policy": "representation表示当前可明确关联的主要制作载体，混合或共享关系详见note；不证明整源、形态、尺寸、接缝或画面完成",
+  "sources": [
+    {
+      "source_id": "S1AA-east-conveyor-north",
+      "original_role": "东岸S1Z的北续段：封闭波纹钢输送廊、两座X形转运塔与塔顶机房，岛内拱顶维修棚组；层岩崖、秋树、芦苇和内外水道礁石。",
+      "production_modules": [
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/east_transfer_pair/east_transfer_pair.tscn",
+        "game/assets/environment/industrial_iu28/repair_group.tscn",
+        "game/assets/environment/east_low_gallery/east_low_gallery.tscn",
+        "game/scripts/map_f_east_continuous_gallery_connection.gd",
+        "game/assets/environment/east_continuous_gallery/east_continuous_gallery.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待制作/待决定：与S1Z连续的低位封闭波纹钢廊及内侧水道芦苇礁石"
+      ],
+      "note": "本批制作独立双X形转运/提升塔、塔间斜封闭桥及两座拱顶维修棚，1:1接入东岸；不声称整段S1AA岸线及低位长廊全部恢复。 新低位封闭廊以完整支承、波纹墙、厚顶盖及两个闭合进料管连接新双塔；未登记为旧S1Z到旧高塔的全岸贯通。 新中段长带末端到既有低位廊外端12.3米完整连续封闭廊已制作接入；旧设备/端墙保留，不登记为原始S1Z到全岸全部源的贯通完成。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1AB-east-quay-towers",
+      "original_role": "东码头双高提升井架、两塔间高位斜输送桥和低位廊；平台设备箱、旧管、层岩秋树，直岸码头与短系船柱。",
+      "production_modules": [
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/east_lifting_tower/east_lifting_tower.tscn",
+        "game/assets/environment/industrial_quay_crane/industrial_quay_crane.tscn",
+        "game/assets/environment/industrial_quay_props/quay_container_stack.tscn",
+        "game/assets/environment/industrial_quay_props/quay_bollards_and_fenders.tscn",
+        "game/assets/environment/east_transfer_pair/east_transfer_pair.tscn",
+        "game/assets/environment/east_low_gallery/east_low_gallery.tscn",
+        "game/scripts/map_f_east_continuous_gallery_connection.gd",
+        "game/assets/environment/east_continuous_gallery/east_continuous_gallery.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待制作/待决定：第二座高提升井架与双塔组合关系",
+        "待制作/待决定：两塔/崖间高位斜输送桥及低位连续输送廊",
+        "待决定：设备集装箱到管道/接线箱的完整组合，以及顺直外码头墙"
+      ],
+      "note": "正式工业模块明确引用一件高塔、独立吊机和码头道具。吊机不等同第二座提升井架；集装箱/系缆柱只对应其公开具名角色，不表示AB全区形态已恢复。 本批另制双转运/提升塔间斜封闭桥，作为完整独立组合；尚未连接旧10米提升塔，不把它登记为S1AB整段已恢复。 新低位封闭廊以完整支承、波纹墙、厚顶盖及两个闭合进料管连接新双塔；未登记为旧S1Z到旧高塔的全岸贯通。 新中段长带末端到既有低位廊外端12.3米完整连续封闭廊已制作接入；旧设备/端墙保留，不登记为原始S1Z到全岸全部源的贯通完成。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1AC-east-derrick-yard",
+      "original_role": "东内采石起重场：约10米蓝顶井架、多台黄黑采掘设备及斜动臂，浅屋顶黄色门设备棚、管线/输送支架、预制板作业场与旧设备箱。",
+      "production_modules": [
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/east_lifting_tower/east_lifting_tower.tscn",
+        "game/assets/environment/industrial_quay_crane/industrial_quay_crane.tscn",
+        "game/assets/environment/industrial_iu28/thermal_group.tscn",
+        "game/assets/environment/valley_conveyor/valley_conveyor.tscn",
+        "game/assets/environment/industrial_quay_props/quay_cable_reel.tscn",
+        "game/scripts/map_f_east_drilling_service_connection.gd",
+        "game/assets/environment/east_drilling_service_group/east_drilling_service_group.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：原场内棚、管道与贯穿输送支架的原构图连接；新海侧设施是完整独立改编，不代表原11×12米场区恢复"
+      ],
+      "note": "高塔、斜臂吊机、黄色门机房和输送机有独立正式引用；机房是原创变电设备楼的角色改编，不能据此替源井架群作整区判定。源假路/格子不由景观复制。 新制海侧完整采掘检修组：一座紧凑黄黑钻架、三间小控制/工具房、锈钢堆、预制板地坪、矮围栏及短连接管线；全深平台承底和完整检修桥独立接入。原10米井架/吊机/道路保持，紧凑组不替代其高度或原场区构图，不新增角色路径、地产或碰撞。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1AD-central-obelisk-plaza",
+      "original_role": "中央金芯深色方尖碑、多层石台与台阶、钟塔/升降塔；石铺广场、曲径、南侧低设备房和秋树常绿树及紫花树。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AD-atomic-plaza.tscn#S1AD-obelisk",
+        "game/assets/scheme1_candidates/S1AD-atomic-plaza.tscn#clock-north/clock-south",
+        "game/assets/scheme1_candidates/S1AD-atomic-plaza.tscn#mixed-tree/gold-tree",
+        "game/assets/scheme1_candidates/S1-combined-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：小碑铭石的独立身份（方尖碑整件内部未逐形辨识）",
+        "待制作/待决定：四角弯曲步道与南侧平顶低设备房",
+        "待决定：西南紫花树与低灌丛的专属落位"
+      ],
+      "note": "组合场景明确挂接AD，并命名方尖碑、两件clock和树木对象。这里只记录整件对象节点关联，不从名称推定台基内部细节或原8米比例。"
+    },
+    {
+      "source_id": "S1AE-water-courtyard",
+      "original_role": "西内连通式古典水院：白石折曲驳岸、六/八角红柱黑瓦亭、临水回廊、水渠石拱桥与小平桥、太湖式叠石和柳松花树。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AE-finished-water-garden.tscn#pavilion/stair-pavilion/gate/stone-bridge/garden-rock",
+        "game/assets/scheme1_candidates/S1AE-finished-water-garden.tscn#AE_SeparateGroundWaterBanks",
+        "game/assets/scheme1_candidates/S1-combined-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：源六/八角攒尖主亭与临水回廊的明确形态身份（现有pavilion名称不作形态证明）",
+        "待制作/待决定：小石板平桥、小石灯及粉色花树的明确对象对应",
+        "待决定：太湖式孔洞叠石与多池窄渠的具名组合"
+      ],
+      "note": "AE场景已有亭、阶亭、门、石桥、景石、柳松和独立水岸节点。AN八角亭是另一处正式模块，不能无接线依据将其记成AE主亭替换。"
+    },
+    {
+      "source_id": "S1AF-se-workshops-cliff",
+      "original_role": "东南内排双工业工坊、装卸空间、黄管梯与屋顶设备；岩崖、设备小平台/小泵房、芦苇礁石潟湖和南防洪墙。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AF-finished-industrial-yard.tscn#workshop-tall/workshop-side/loading-canopy",
+        "game/assets/scheme1_candidates/S1AF-finished-industrial-yard.tscn#cliff-bank/utility-box/IndependentLagoon/IndependentIndustrialShore",
+        "game/assets/scheme1_candidates/S1-combined-scenery.tscn",
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待制作/待决定：两楼间橙色叉车、锈色料箱/钢架的具名完整对象",
+        "待决定：工坊屋顶通风/空调及外挂黄管梯的独立身份",
+        "待决定：源白色平顶小泵房、带围栏低设备台与大片枯芦苇的明确组合"
+      ],
+      "note": "AF场景明确引用两楼、棚、崖、设备箱、秋树、独立地面水岸；南渠可共享芦苇水环境。只按命名引用关联，不推定整件内部未命名附属件存在。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1AG-central-water-stairs",
+      "original_role": "中央三段白石礼仪水阶、低石牌坊、入水箱形码头；对称观赏树/石凳、岩岛潟湖、西侧小水梯和水口墙。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AG-water-stair-layout-r3.tscn#ceremonial-stair-stage-grounded/ThreeStageWaterStair",
+        "game/assets/scheme1_candidates/S1AG-water-stair-layout-r3.tscn#water-deck-west/water-deck-east/rock-island/IndependentCentralWater",
+        "game/assets/scheme1_candidates/S1-combined-five-r3-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：低石牌坊和浮动箱形码头的独立身份（阶台/水台引用未单列其形态）",
+        "待制作/待决定：一常一金对称观赏树、石凳及西侧短水梯",
+        "待决定：多座岩岛与水口两侧矮墙的明确对象关系"
+      ],
+      "note": "三段水阶与独立水、岸、水台、岩岛有明确节点。现有结果不是源三段码头全形判定；源外缘道路由正式道路层承接。"
+    },
+    {
+      "source_id": "S1AH-sw-garden-pavilion",
+      "original_role": "西南现代玻璃园亭、白石曲堤/折角栈道与涵洞；分层密林曲径、金芦苇和礁石潟湖，连接南防洪墙。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AH-water-pavilion-garden-r2.tscn#pavilion-west-native/curved-garden-bridge-repaired/AH_PavilionDykeConnector",
+        "game/assets/scheme1_candidates/S1AH-water-pavilion-garden-r2.tscn#wide-layered-tree-r2/garden-rock/gold-reeds-native/AH_IndependentLagoon",
+        "game/assets/scheme1_candidates/S1-combined-six-r2-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：西端小方涵洞口的明确完整对象身份",
+        "待制作/待决定：石板曲径和紫花灌丛的专属组合",
+        "待决定：亭前短阶与石栏是否由原亭整件承接"
+      ],
+      "note": "源亭、曲桥/堤连接、树、芦苇、岩和独立水岸已有引用。亭与曲堤仍按完整对象关联；不拿别处新增八角亭代替这个现代亭。"
+    },
+    {
+      "source_id": "S1AI-ne-industrial-pod",
+      "original_role": "东北岩崖工业组团：秋树崖岭高架廊、白圆角玻璃机械舱和双青绿泵房；下沉工坊/蓝顶棚、罐箱与红白管件。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AI-industrial-compound-r4.tscn#AI_cliff-ridge-native-r5/AI_conveyor-native",
+        "game/assets/scheme1_candidates/S1AI-industrial-compound-r4.tscn#AI_white-pod-native-windows-r4/AI_pump-room-native-windows-r4/AI_pump-room-native-windows-r5",
+        "game/assets/scheme1_candidates/S1AI-industrial-compound-r4.tscn#AI_workshop-native-windows-r4/AI_yard-equipment-native/AI_equipment-shed-native-windows-r4",
+        "game/assets/scheme1_candidates/S1-combined-seven-ai-r4-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待制作/待决定：高架廊东端更高提升楼及明确连接",
+        "待决定：白舱天线/金机械齿轮门的独立身份",
+        "待决定：下沉挡墙和红白管材堆是否由未细分yard-equipment整件承接"
+      ],
+      "note": "工业舱、双泵房、工坊、棚、岩树和输送构件都有源名节点；没有把零散设备节点扩写成源所有细节。外围高塔与本区廊端尚无明确连接。"
+    },
+    {
+      "source_id": "S1AJ-north-main-gate",
+      "original_role": "正北内排城主大门、金面石柱/白飞檐、红毯、围墙与双门房双金灯；门内方亭、松秋树及车桶箱拖车小院。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AJ-north-courtyard-r4.tscn#AJ_ceremonial-gate-native/AJ_gatehouse-native/AJ_gold-lamp-native/AJ_CompleteFlankingWall/AJ_RedPortalCarpet",
+        "game/assets/scheme1_candidates/S1AJ-north-courtyard-r4.tscn#AJ_open-square-pavilion-native/AJ_layered-pine-native/AJ_yellow-canopy-cart-native/AJ_blue-drums-pallet-crate-native/AJ_utility-trailer-native",
+        "game/assets/scheme1_candidates/S1-combined-seven-plus-aj-r4-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：门内碎石主道与修剪灌丛的明确对象关系"
+      ],
+      "note": "双门房/灯、红毯、围墙、方亭、小院道具和种植床均有命名引用。AJ内排门与新增S1Q北岸礼仪门为两个入口，不合并为同一件，也不据节点名判其观感。"
+    },
+    {
+      "source_id": "S1AK-nw-garden-pool",
+      "original_role": "西北玻璃长厅与上池、白圆舱/青绿泵房、下沉水池园林、叠石喷泉/圆涌泉、白石桥、景石和混交紫花密植。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AK-glasshall-pool-r9.tscn#AK_glasshall-transparent-interior-native/AK_UpperGardenPool/AK_sunken-pool-bridge-native",
+        "game/assets/scheme1_candidates/S1AK-glasshall-pool-r9.tscn#AK_stone-stack-fountain-layered-r8-native/AK_circular-spring-native/AK_S1AI-white-pod-native-windows-r4/AK_S1AI-pump-room-native-windows-r4",
+        "game/scripts/scheme1_ak_excavation.gd",
+        "game/assets/scheme1_candidates/S1-combined-eight-plus-ak-r9-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：源太湖式奇峰孔洞景石的明确形态身份（通用source-rock节点不作该形态证明）"
+      ],
+      "note": "玻璃厅内件、上下池、桥、两种喷泉、设备台与庭园植物均有引用。这里只关联施工对象和显式地坪/水池处理，不测池深或地形接缝。"
+    },
+    {
+      "source_id": "S1AL-nw-canal-garden",
+      "original_role": "西北海堤内渠、石拱桥、圆水景与景石；两端蓝瓦小屋、渠东方亭门房、林庭步道和东缘小设备。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1AL-canal-layout-r3.tscn#folded-canal-native/stone-arch-bridge-native/blue-roof-cottage-native/blue-roof-canal-gatehouse-native/seawall-buttress-module-native",
+        "game/assets/scheme1_candidates/S1AL-canal-layout-r3.tscn#AL_WaterFeature/AL_Garden/source-equipment119",
+        "game/scripts/scheme1_al_excavation.gd",
+        "game/assets/scheme1_candidates/S1-combined-nine-plus-al-r3-scenery.tscn"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：东缘白色方形设备与source-equipment119的身份对应；索引名称不足以确定功能/形态"
+      ],
+      "note": "AL是西侧连续渠道、海堤、岸屋、桥和植被复用的正式来源；其对象亦被AM/AN和南渠调用，不为多个来源重复整块堆放。"
+    },
+    {
+      "source_id": "S1AM-west-canal-greenway",
+      "original_role": "西侧连续海堤和自然内渠绿道；浅滩草坡入水、折角白岸阶、石径、紫花混交林及东侧开阔草地小庭院。",
+      "production_modules": [
+        "game/scripts/map_f_western_waterfront.gd#AM_AN_WesternWaterfront/AMForestBankWalk/OffsetCanalBed/OffsetBank",
+        "game/assets/scheme1_candidates/S1AL-folded-canal-native.glb",
+        "game/assets/scheme1_candidates/S1AL-seawall-buttress-module-native.glb",
+        "game/scripts/map_f_perimeter_greenway.gd"
+      ],
+      "representation": "SHARED_CONTINUOUS_ENVIRONMENT",
+      "remaining_named_elements": [
+        "待制作/待决定：渠道东折处自然草坡浅滩与低白石阶",
+        "待决定：东侧分叉土径、开阔林地及白墙小庭院的明确对应"
+      ],
+      "note": "AM/AN制作模块明确构建西侧连续渠道、偏移连接、步道和整件林木/景石；不复制提示词的假道路或产权绿圃，不代表自然岸形已逐项恢复。"
+    },
+    {
+      "source_id": "S1AN-sw-coverbridge-yard",
+      "original_role": "西南木廊桥水院、青瓦白墙厅堂、八角灰瓦红柱亭；河口、长木栈桥与方形多孔亲水台、南防洪墙和密林。",
+      "production_modules": [
+        "game/scripts/map_f_western_waterfront.gd#ANCourtyardFloor/ANCourtyardWhiteWall/ANWoodPierBoard/ANConcretePlatformDeck/ANOpenPlatformPillar",
+        "game/assets/environment/s1an_covered_bridge/s1an_covered_bridge.tscn",
+        "game/assets/environment/s1an_octagonal_pavilion/s1an_octagonal_pavilion.tscn",
+        "game/assets/scheme1_candidates/S1AL-blue-roof-cottage-native.glb",
+        "game/assets/scheme1_candidates/S1AL-blue-roof-canal-gatehouse-native.glb"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待制作/待决定：院中小树/景石及北侧缓坡石板入口的明确组合",
+        "待决定：河口浅滩、白色流痕与巨石的专属关系"
+      ],
+      "note": "廊桥、八角亭和码头台为独立原创重建；厅堂/门房、渠道和树石复用AL等完整对象。只记录接线，不从模块名称推定多孔台或屋面细节已达到源形态。"
+    },
+    {
+      "source_id": "S1G-mid",
+      "original_role": "西岸中段河流、木质有顶桥、石堤栏杆/两水阶、北侧石木小堰与两岸混交密林。",
+      "production_modules": [
+        "game/scripts/map_f_western_waterfront.gd",
+        "game/assets/scheme1_candidates/S1AL-canal-layout-r3.tscn",
+        "game/assets/environment/s1an_covered_bridge/s1an_covered_bridge.tscn",
+        "game/scripts/map_f_west_mid_waterworks_connection.gd",
+        "game/assets/environment/west_mid_waterworks/west_mid_waterworks.tscn",
+        "game/assets/environment/west_single_pitch_bridge/west_single_pitch_bridge.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：自然草坡曲土径与混交紫花林的专属组合；共享树/渠不作为逐项形态证明"
+      ],
+      "note": "原西渠/海堤/林带继续由共享连续环境承接。中段新增独立完整单坡雨顶木桥；北段新增石木小堰/薄白落水，北南两组完整下水石阶和低石栏。原生1:1，不把AN双坡桥当作G单坡桥，不声明整源全部形态完成。"
+    },
+    {
+      "source_id": "S1H-south-end",
+      "original_role": "西岸南端古海塘小闸、双闸墩与尖分水墩；多角临水亭、短木桥、金芦苇湿地及针叶/竹/阔叶林脊。",
+      "production_modules": [
+        "game/scripts/map_f_western_waterfront.gd",
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/assets/environment/s1an_octagonal_pavilion/s1an_octagonal_pavilion.tscn",
+        "game/assets/scheme1_candidates/S1AH-gold-reeds-native.glb",
+        "game/scripts/map_f_west_small_tidal_gate_connection.gd",
+        "game/assets/environment/west_small_tidal_gate/west_small_tidal_gate.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：竹林与南段礁石白水/湿地的专属完整组合"
+      ],
+      "note": "原临水亭、河口、芦苇和堤渠由AN/南渠共享完整对象承接。本批新增独立小古海塘双侧墩/中央朝北尖分水墩/两通水口/完整厚石塘顶/系船石柱，以及短完整木便桥；不将既有K石闸或X龙门闸作为H尖分水结构。原生1:1接入，未声明整源全部形态完成。"
+    },
+    {
+      "source_id": "S1J-southwest-waterfront",
+      "original_role": "南岸西段石堤、顶步道和低石栏，东三分之一处下水阶与登岸石台；金芦苇湿石和内岸林草土径。",
+      "production_modules": [
+        "game/scripts/map_f_sw_quay_connection.gd",
+        "game/assets/environment/southwest_quay/southwest_quay.tscn",
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/scripts/map_f_perimeter_greenway.gd",
+        "game/scripts/map_f_sw_water_stairs_connection.gd",
+        "game/assets/environment/sw_water_stairs/sw_water_stairs.tscn"
+      ],
+      "representation": "SHARED_CONTINUOUS_ENVIRONMENT",
+      "remaining_named_elements": [
+        "待决定：连续低石栏顶步道与源内岸曲土径的明确组合"
+      ],
+      "note": "局部SW码头及南渠/芦苇/林带承接连续岸线角色，不能据局部完整模块视作J长岸全形。新表不测源2.2米堤高或长度。 西南独立完整下水石阶/临水石平台已制作接入，不以此声明整段2.2米源岸墙及全部源植被完成。"
+    },
+    {
+      "source_id": "S1K-south-water-gate",
+      "original_role": "南侧石水闸/礼仪入口：高帽双石柱、抬高厚桥台、宽双段石阶与前坪，两侧连续石堤栏杆；源要求无门扇。",
+      "production_modules": [
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/assets/environment/south_stone_watergate/south_stone_watergate.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：源无门扇开口形态与生产钢闸板/机械构件的改编关系",
+        "待决定：源临水湿石、芦苇与前坪曲径的专属对应"
+      ],
+      "note": "正式南渠明确接入完整原创石闸。生产依后续委托增加实体闸板与机械，不回写原提示词，也不将其宣称为源所有形态一致。"
+    },
+    {
+      "source_id": "S1L-southeast-industrial",
+      "original_role": "南岸石堤向高混凝土防洪墙过渡，墙顶检修件；斜钢桁架输送桥接抬高设备平台、机器和管线，东侧岩崖窄水道。",
+      "production_modules": [
+        "game/scripts/map_f_southeast_rockshore.gd#FullShoreRetainingWall/ShoreTopMaintenanceDeck/CompleteWallLadderRail",
+        "game/assets/environment/se_equipment_platform/se_equipment_platform.tscn",
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/valley_conveyor/valley_conveyor.tscn",
+        "game/assets/environment/se_platform_transfer/se_platform_transfer.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：墙面短系缆柱、秋灌木与窄入水道的专属对应"
+      ],
+      "note": "石/混凝土墙、栏杆、检修梯、岩组和完整设备平台保留。平台整件上移2米，新闭合基础/四承柱/钢交撑/下层检修梯承接；完整斜钢桁架输送桥按岸墙Y2.60→平台Y3.60接头构建。地面输送机仍独立保留，不作为新跨接替代，不声明整源全部形态完成。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1M-east-quarry",
+      "original_role": "东采石场高格构动臂吊机、移动小黄吊机和工具车；平顶检修棚/双集装箱小屋/小黄龙门架，岩崖中层输送桥与北端转运/提升结构。",
+      "production_modules": [
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/industrial_quay_crane/industrial_quay_crane.tscn",
+        "game/assets/environment/east_lifting_tower/east_lifting_tower.tscn",
+        "game/assets/environment/industrial_quay_props/quay_container_stack.tscn",
+        "game/assets/environment/valley_conveyor/valley_conveyor.tscn",
+        "game/scripts/map_f_quarry_service_connection.gd",
+        "game/assets/environment/quarry_service_yard/quarry_container_cabins.tscn",
+        "game/assets/environment/quarry_service_yard/quarry_mobile_service.tscn",
+        "game/scripts/map_f_east_mid_transfer_connection.gd",
+        "game/assets/environment/east_mid_transfer/east_mid_transfer.tscn",
+        "game/scripts/map_f_east_continuous_gallery_connection.gd",
+        "game/assets/environment/east_continuous_gallery/east_continuous_gallery.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：岩崖/秋灌木与服务场地的专属关系"
+      ],
+      "note": "现大型吊机、高塔、箱堆、输送机保留；本批新增独立双波纹钢门窗生活小屋，以及小黄移动吊机、工具车、黄龙门架、浅混凝土开口检修棚和双托盘管/块整组。两组原生1:1接入，车辆为静态景观，箱堆不作为生活小屋，不声明整段S1M贴崖输送和岩组全部完成。 本批新增东岸独立封闭转运节点、北入带接O低段末端，以及南向中层长桁架带，保留原吊机/高塔/箱堆；仅登记完整设施与施工连接，不声明岩崖秋树或整源全部形态完成。 新中段长带末端到既有低位廊外端12.3米完整连续封闭廊已制作接入；旧设备/端墙保留，不登记为原始S1Z到全岸全部源的贯通完成。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1N-east-quarry-north",
+      "original_role": "北采石服务区：双贴崖提升塔、斜降封闭输送廊与短开敞段；下沉平台双低深色车间、黄管服务罐/管堆、八角玻璃设备楼。",
+      "production_modules": [
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/quarry_workshops/quarry_workshops.tscn",
+        "game/assets/environment/industrial_iu28/electric_miner.glb",
+        "game/scripts/map_f_northern_quarry.gd",
+        "game/scripts/map_f_north_quarry_transfer_connection.gd",
+        "game/assets/environment/north_quarry_transfer/north_quarry_transfer.tscn",
+        "game/scripts/map_f_north_transfer_gallery_connection.gd",
+        "game/assets/environment/north_transfer_gallery/north_transfer_gallery.tscn",
+        "game/scripts/map_f_north_sunken_workshop_connection.gd",
+        "game/assets/environment/north_sunken_workshop/north_sunken_workshop.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：工具车辆的专属来源采用关系"
+      ],
+      "note": "双车间、服务罐/黄管/管堆以及八角机柜楼按既有独立委托重建；北岩和gallery为共享构件。没有把一座10米塔与东北5米塔机械相加算成N双贴崖塔。 北侧新增完整双提升塔、封闭斜降廊与末端开敞钢桁架输送段；旧平直廊脚本保留但当前安装入口已替换。原岩壁及道路独立保留，未声明整源完成。 本批完整折线封闭廊按N短开敞带顶面接O塔西面上部，保留完整端口适配/转接罩和原物件；只登记N→O新施工连续关系。 双车间整件下移.60米，采用独立重构凹地、完整深承台、四侧挡墙与南口实体检修階梯，不改道路或产权。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1O-ne-corner",
+      "original_role": "东北岩岬、5米开放采石头架、伸水混凝土码头；4.5米烟囱泵/锅炉房、钢板转运塔与两段斜输送，岸墙秋树黄管。",
+      "production_modules": [
+        "game/scripts/map_f_ne_headland.gd#CompleteClosedHeadland/CompleteHoistBearing",
+        "game/assets/environment/ne_quarry_hoist/ne_quarry_hoist.tscn",
+        "game/scripts/map_f_ne_quay_pad.gd",
+        "game/scripts/map_f_industrial_quay.gd",
+        "game/assets/environment/industrial_iu28/refinery.glb",
+        "game/scripts/map_f_northern_waterfront.gd",
+        "game/scripts/map_f_ne_transfer_connection.gd",
+        "game/assets/environment/ne_transfer_plant/ne_transfer_plant.tscn",
+        "game/scripts/map_f_north_transfer_gallery_connection.gd",
+        "game/assets/environment/north_transfer_gallery/north_transfer_gallery.tscn",
+        "game/scripts/map_f_east_mid_transfer_connection.gd",
+        "game/assets/environment/east_mid_transfer/east_mid_transfer.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：其他南来原廊与N→O新连续廊的专属来源关系",
+        "待决定：源岸墙秋树/波沫与现共享岸线的专属关系"
+      ],
+      "note": "原完整岩岬、头架/承台、码头台和烟囱泵房保留。本批新增钢板转运塔和完整承台/外前承柱、高低斜开敞输送、从塔经高管/立管接现泵出口的黄管整组；原生1:1接入，不声明旧有顶廊到塔入口或整源全部形态完成。 本批完整折线封闭廊按N短开敞带顶面接O塔西面上部，保留完整端口适配/转接罩和原物件；只登记N→O新施工连续关系。 本批新增东岸独立封闭转运节点、北入带接O低段末端，以及南向中层长桁架带，保留原吊机/高塔/箱堆；仅登记完整设施与施工连接，不声明岩崖秋树或整源全部形态完成。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1P-north-quarry-west",
+      "original_role": "北采石岸墙与下水阶；岩尖台地、黄门浅顶暗工坊/管材料箱、高支架斜输送终端，八角台座上的圆白玻璃设备舱。",
+      "production_modules": [
+        "game/scripts/map_f_northern_waterfront.gd#CompleteWaterStair/CompleteQuayWall",
+        "game/scripts/map_f_northern_quarry.gd",
+        "game/scripts/map_f_north_quarry_west_connection.gd",
+        "game/assets/environment/north_quarry_west/north_quarry_west.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：源秋树/金灌木/轮迹与共享北岸林带的专属关系"
+      ],
+      "note": "北岸墙和下水阶由共享完整岸线承接；本批新增独立岩尖、黄门深色工坊/管堆/锈料箱、高架斜开敞输送终端与工坊转运平台、八角双阶座圆白壳青玻璃带黄线设备舱。原生1:1完整对象接入；不以新组合声明整源全部形态完成。旧平直廊未挂载，不作为当前P载体。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    },
+    {
+      "source_id": "S1Q-north-gate",
+      "original_role": "北岸礼仪石门：双宽深灰墩嵌白面、重门楼灰瓦翘檐与浅脊；双影壁瓦帽/细石灯、南台阶铺地、双大松及东岩秋树。",
+      "production_modules": [
+        "game/scripts/map_f_north_gate_connection.gd",
+        "game/assets/environment/north_ceremonial_gate/north_ceremonial_gate.tscn",
+        "game/scripts/map_f_northern_waterfront.gd",
+        "game/scripts/map_f_perimeter_greenway.gd"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：源双大型成熟松树的成对角色（现绿道保留混交树，不据此推定两株皆为松）",
+        "待制作/待决定：门基灌丛、东端岩秋树过渡与低石凳的明确对应"
+      ],
+      "note": "新石门及其影壁、灯、完整屋面/台阶按S1Q独立制作接线；周边连续北墙与绿道复用，不重复内排AJ门楼。"
+    },
+    {
+      "source_id": "S1R-north-garden-west",
+      "original_role": "北岸长玻璃亭廊与短辅助翼、石台/蓝灰浅屋面/暖窗；不规则观赏池、天然层石边与平石桥，曲径草丘紫花灌木、灯凳和成熟针叶树。",
+      "production_modules": [
+        "game/scripts/map_f_north_garden_connection.gd",
+        "game/assets/environment/north_garden_pavilions/north_garden_pavilions.tscn",
+        "game/scripts/map_f_north_pond_connection.gd",
+        "game/assets/environment/north_garden_pond/north_garden_pond.tscn",
+        "game/scripts/map_f_northern_waterfront.gd",
+        "game/scripts/map_f_perimeter_greenway.gd",
+        "game/scripts/map_f_north_garden_planting_connection.gd",
+        "game/assets/environment/north_garden_planting/north_garden_planting.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待制作/待决定：修剪草丘、蜿蜒石板小径和低修剪篱的专属完整组合",
+        "待决定：两株紫花灌木/小树、低石灯与一株巨大针叶树的专属对象落位"
+      ],
+      "note": "两座独立完整低建筑与抬石基池/石脚桥按R源具名元素制作。现绿道有紫花树/松/金灯，但未以这些引用推定源低石灯或巨大针叶比例。 新独立西段种植坛/草丘/曲修剪篱/紫花灌木/石板径/完整石凳与石灯已接入，不以通用绿道推断整源植被对应。"
+    },
+    {
+      "source_id": "S1S-nw-corner",
+      "original_role": "西北厚石角堡台、切角帽石/检修台/短阶系柱；西岸扶壁堤、密针叶林、内湾圆水景/跌水及双拱桥、小泵房与南亭。",
+      "production_modules": [
+        "game/scripts/map_f_nw_quay_connection.gd",
+        "game/assets/environment/nw_quay_corner/nw_quay_corner.tscn",
+        "game/scripts/map_f_northern_waterfront.gd",
+        "game/scripts/map_f_western_waterfront.gd",
+        "game/assets/scheme1_candidates/S1AL-canal-layout-r3.tscn",
+        "game/scripts/map_f_nw_stone_pumphouse_connection.gd",
+        "game/assets/environment/nw_stone_pumphouse/nw_stone_pumphouse.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：内湾两座短拱桥与水景跌水的专属关系；AL桥/水景可共享但尚未对应源成组数量",
+        "待制作/待决定：小石泵房、南端深顶亭及石阶种植台/蕨类的明确对象对应",
+        "待决定：S源南端石水门的独立身份"
+      ],
+      "note": "角堡台为独立重建，西北墙连件与AL堤渠水景共享。S源内湾不另堆一整块；仍须逐具名角色决定后续对象。 按S1S提示词独立接入深蓝灰筒瓦双坡单层石泵房/静态内泵/短管/台阶；旧平顶概括不作为新房规格，保留AL小屋，不声明整源完成。"
+    },
+    {
+      "source_id": "S1T-west-edge-canal",
+      "original_role": "西侧扶壁石堤/系柱梯、水阶；内弯渠双小池、北三分之一处石拱桥、临水小亭与石径，棕榈针叶蕨灌混植。",
+      "production_modules": [
+        "game/scripts/map_f_western_waterfront.gd",
+        "game/assets/scheme1_candidates/S1AL-canal-layout-r3.tscn#stone-arch-bridge-native/blue-roof-cottage-native",
+        "game/scripts/map_f_nw_quay_connection.gd"
+      ],
+      "representation": "SHARED_CONTINUOUS_ENVIRONMENT",
+      "remaining_named_elements": [
+        "待制作/待决定：内弯渠扩大为两小池及不规则植石岸的专属对应",
+        "待决定：临水小亭与AL小屋的改编关系",
+        "待制作/待决定：两处短水階、棕榈及蕨类具名完整对象"
+      ],
+      "note": "西海堤、渠道、拱桥、房屋与松阔叶采用已有AL/西渠共享对象；没有独立T整块引用，不按相近颜色推定棕榈或双池。"
+    },
+    {
+      "source_id": "S1U-west-lagoon",
+      "original_role": "西侧扶壁堤与宽静潟湖、自然岩岸；北三分之一处小瓦顶木廊桥和石登岸平台、东岸曲石径、南亭顶与棕榈紫花绿植。",
+      "production_modules": [
+        "game/scripts/map_f_western_waterfront.gd",
+        "game/assets/environment/s1an_covered_bridge/s1an_covered_bridge.tscn",
+        "game/assets/scheme1_candidates/S1AL-natural-canal-rocks-native.glb",
+        "game/assets/scheme1_candidates/S1AL-seawall-buttress-module-native.glb"
+      ],
+      "representation": "SHARED_CONTINUOUS_ENVIRONMENT",
+      "remaining_named_elements": [
+        "待制作/待决定：宽潟湖及完整自然岩岸的专属组合",
+        "待决定：廊桥石登岸平台/低系柱及曲石径的明确对应",
+        "待决定：南端小亭、棕榈与垂水花灌木的完整对象关系"
+      ],
+      "note": "有顶木桥复用AN完整对象，堤渠/岩树复用西水系；这是施工共享建议与现有载体关联，不能当作原U整块已完整接入。"
+    },
+    {
+      "source_id": "S1V-sw-corner",
+      "original_role": "西南南码头：条石扶壁墙、短黑系柱、登岸梯、圆头曲角石墩与小深色灯；潟湖低长木桥/方墩码头、六角筒瓦水榭及密植曲径。",
+      "production_modules": [
+        "game/scripts/map_f_sw_quay_connection.gd",
+        "game/assets/environment/southwest_quay/southwest_quay.tscn",
+        "game/scripts/map_f_western_waterfront.gd#ANWoodPierBoard/ANConcretePlatformDeck",
+        "game/assets/scheme1_candidates/S1AH-water-pavilion-garden-r2.tscn",
+        "game/scripts/map_f_sw_hex_pavilion_connection.gd",
+        "game/assets/environment/sw_hex_water_pavilion/sw_hex_water_pavilion.tscn",
+        "game/scripts/map_f_sw_pavilion_garden_connection.gd",
+        "game/assets/environment/sw_pavilion_garden/sw_pavilion_garden.tscn",
+        "game/scripts/map_f_south_west_wall_return_connection.gd",
+        "game/assets/environment/south_west_wall_return/south_west_wall_return.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：新低木桥/完整方石墩与原长栈桥的专属长度关系"
+      ],
+      "note": "SW独立码头明确对应V条石、系柱、梯、圆头墩和小灯。只关联本组完整对象；既有西南院/亭是否承担其余V角色留待主控决定。 新制作独立六角蓝灰筒瓦攒尖水榭、低木桥和完整方石墩，保留原八角亭/廊桥，不以它们代替六角形态。 西南曲角码头北侧新增完整棕榈/低柏树/分枝紫花灌丛/蕨类/自附垂藤和厚石曲径小花园；不声明原始12米源构图或全部混交大乔木完整复原。 新制完整西端弯折墙/十二级检修台阶/低位平台/短连接桥，承底至-.90，连接高外墙与低码头的高度过渡；只作环境施工改编，不增角色道路，不声明原源整构图完成。"
+    },
+    {
+      "source_id": "S1W-south-floodwall",
+      "original_role": "南侧连续混凝土防洪墙、方墩巡道/西短曲墙；东段圆手轮小闸、墙外树礁岛、北潟湖礁石金芦苇和白建筑边缘。",
+      "production_modules": [
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/assets/scheme1_candidates/S1AL-folded-canal-native.glb",
+        "game/assets/scheme1_candidates/S1AH-gold-reeds-native.glb",
+        "game/scripts/map_f_southeast_rockshore.gd",
+        "game/scripts/map_f_south_valve_sluice_connection.gd",
+        "game/assets/environment/south_valve_sluice/south_valve_sluice.tscn",
+        "game/scripts/map_f_south_waterside_dressing_connection.gd",
+        "game/assets/environment/south_waterside_dressing/south_waterside_dressing.tscn",
+        "game/scripts/map_f_south_tree_islet_connection.gd",
+        "game/assets/environment/south_tree_islet/south_tree_islet.tscn",
+        "game/scripts/map_f_south_continuous_floodwall_connection.gd",
+        "game/assets/environment/south_continuous_floodwall/south_continuous_floodwall.tscn",
+        "game/scripts/map_f_south_west_wall_return_connection.gd",
+        "game/assets/environment/south_west_wall_return/south_west_wall_return.tscn",
+        "game/scripts/map_f_north_white_hall_connection.gd",
+        "game/assets/environment/north_white_hall/north_white_hall.tscn"
+      ],
+      "representation": "SHARED_CONTINUOUS_ENVIRONMENT",
+      "remaining_named_elements": [],
+      "note": "南渠、芦苇与SE石混凝土过渡为共享岸线载体；折角渠道岸不自动等同源外海高墙。X龙门架或K机械石闸不等同W圆阀门小闸。 本轮按research/dispatch/S1W-MULTIVIEW-prompt.md的方闸墩、圆阀门手轮与半浸闸板制作小控制闸；圆形描述不推断为圆拱门。实际接入阶段见TASK。 完整小型控制闸已独立接入南渠；不把圆手轮当圆拱形态或声明整源完成。 南渠新增完整贯通孔礁石与承底沙色块，渠端新增多分枝秋灌木/枯藤和小黄花；只登记共享具名对象，不推定整块原始构图/崖缝生长位置全部复原。 南堤外侧新增完整低树礁石屿、土层、杂草和自附枯藤/外围礁石；保留原堤墙，不声明整段源墙或白建筑归属完成。 南渠外侧新制完整连续灰混凝土防洪墙：轴Z24.54、局部墙顶2.2、完整承底/压顶/巡道/扶壁/栏杆，预留三处闸设施和船滑道口；原渠岸/设备/植被保留，不宣称原源全部构图或各闸与外墙的结构连接完成。 新制完整西端弯折墙/十二级检修台阶/低位平台/短连接桥，承底至-.90，连接高外墙与低码头的高度过渡；只作环境施工改编，不增角色道路，不声明原源整构图完成。 W图中仅露边缘的浅白低楼改为完整独立单层平顶馆楼，调配至北岸花园预留区；不是裁切残楼或南W原构图复原，不承担地产/道路/行走碰撞。"
+    },
+    {
+      "source_id": "S1X-south-sluice-gantry",
+      "original_role": "南防洪墙续段、桁架启闭龙门架/齿条螺杆电机平台直梯；浅潟湖礁石、短木浮码头、东岸枯芦苇和小黄花。",
+      "production_modules": [
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/assets/environment/south_sluice_gantry/south_sluice_gantry.tscn",
+        "game/assets/scheme1_candidates/S1AH-gold-reeds-native.glb",
+        "game/scripts/map_f_south_wood_dock_connection.gd",
+        "game/assets/environment/south_wood_dock/south_wood_dock.tscn",
+        "game/scripts/map_f_south_waterside_dressing_connection.gd",
+        "game/assets/environment/south_waterside_dressing/south_waterside_dressing.tscn",
+        "game/scripts/map_f_south_continuous_floodwall_connection.gd",
+        "game/assets/environment/south_continuous_floodwall/south_continuous_floodwall.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [],
+      "note": "完整龙门架为独立原创场景，南渠与芦苇共享。没有因架已接入推定西北浮码头或全部潟湖细节已对应。 独立1.4×0.8米短木桩码头及两根旧木系柱已制作，根置于闸架西侧；不推定潟湖礁石/沙底/小黄花或整源完成。 南渠新增完整贯通孔礁石与承底沙色块，渠端新增多分枝秋灌木/枯藤和小黄花；只登记共享具名对象，不推定整块原始构图/崖缝生长位置全部复原。 南渠外侧新制完整连续灰混凝土防洪墙：轴Z24.54、局部墙顶2.2、完整承底/压顶/巡道/扶壁/栏杆，预留三处闸设施和船滑道口；原渠岸/设备/植被保留，不宣称原源全部构图或各闸与外墙的结构连接完成。"
+    },
+    {
+      "source_id": "S1Y-se-boat-slip",
+      "original_role": "南渠船滑道/坞槽：双锈轨、混凝土边墙和检修台栏杆；西墙设备墩/海梯、东南层岩崖及北窄渠芦苇。",
+      "production_modules": [
+        "game/scripts/map_f_southern_waterworks.gd",
+        "game/assets/environment/south_boat_slip/south_boat_slip.tscn",
+        "game/scripts/map_f_southeast_rockshore.gd",
+        "game/assets/scheme1_candidates/S1AH-gold-reeds-native.glb",
+        "game/scripts/map_f_south_equipment_pier_connection.gd",
+        "game/assets/environment/south_equipment_pier/south_equipment_pier.tscn",
+        "game/scripts/map_f_south_waterside_dressing_connection.gd",
+        "game/assets/environment/south_waterside_dressing/south_waterside_dressing.tscn",
+        "game/scripts/map_f_south_continuous_floodwall_connection.gd",
+        "game/assets/environment/south_continuous_floodwall/south_continuous_floodwall.tscn"
+      ],
+      "representation": "REBUILT_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：岩缝枯藤/秋灌木、小黄花及半淹礁石的明确对象关系"
+      ],
+      "note": "完整无船滑道按Y源独立制作，SE岩组/墙梯与南渠共享。只记录施工路径，不测源崖高、岸缝或附件包络。 独立完整混凝土设备方墩/小设备箱/海梯已制作，置于滑道西侧；不推定整段防洪墙或全部岩岸植被完成。 南渠新增完整贯通孔礁石与承底沙色块，渠端新增多分枝秋灌木/枯藤和小黄花；只登记共享具名对象，不推定整块原始构图/崖缝生长位置全部复原。 南渠外侧新制完整连续灰混凝土防洪墙：轴Z24.54、局部墙顶2.2、完整承底/压顶/巡道/扶壁/栏杆，预留三处闸设施和船滑道口；原渠岸/设备/植被保留，不宣称原源全部构图或各闸与外墙的结构连接完成。"
+    },
+    {
+      "source_id": "S1Z-east-conveyor-cliff",
+      "original_role": "东岸南北贯通封闭输送廊与拱顶维修棚、检修平台栏梯/管箱；秋树层岩崖、外海礁石白浪及西南窄水道。",
+      "production_modules": [
+        "game/assets/scheme1_candidates/S1Z-natural-coast-periphery.tscn#S1Z-water-separated-valid/S1Z-north-foundation-support/CompleteSourceRockBank",
+        "game/assets/scheme1_candidates/S1-combined-four-scenery.tscn",
+        "game/scripts/scheme1_candidate_environment.gd#apply_z_coast",
+        "game/scripts/map_f_southeast_rockshore.gd",
+        "game/scripts/map_f_east_continuous_gallery_connection.gd",
+        "game/assets/environment/east_continuous_gallery/east_continuous_gallery.tscn",
+        "game/scripts/map_f_industrial_style_iu28.gd"
+      ],
+      "representation": "IMPORTED_COMPLETE_OBJECTS",
+      "remaining_named_elements": [
+        "待决定：封闭廊、拱顶维修棚及管箱/栏梯在整源对象内的具名身份；当前根引用未分列这些构件",
+        "待制作/待决定：与AA续廊的明确组合连接及西南清浅窄水道细节"
+      ],
+      "note": "正式组合链挂接Z沿岸场景及源对象/基础/岩岸；源文件名含valid不作本表结论。没有读取网格形状判断整源内部未命名设施，故留待决定而非断言其不存在。 新中段长带末端到既有低位廊外端12.3米完整连续封闭廊已制作接入；旧设备/端墙保留，不登记为原始S1Z到全岸全部源的贯通完成。",
+      "iu28_design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+      "iu28_representation": "Reference-adapted independent equipment and shared industrial palette; original source identity retained, not a claim of source reconstruction."
+    }
+  ],
+  "industrial_asset_library": "game/data/industrial-iu28-assets.json"
+}

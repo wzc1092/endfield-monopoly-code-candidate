@@ -1,0 +1,6 @@
+game/assets/
+game/.godot/
+*.exe
+*.pck
+*.zip
+.env*

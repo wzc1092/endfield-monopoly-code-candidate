@@ -1,0 +1,221 @@
+{
+  "schema": "map-f-large-property-presentation-contract/3",
+  "batch": "REBUILD01-LARGE5",
+  "status": "ASSET9_L1_L5_RUNTIME_INTEGRATION_VISUAL_REVIEW_PENDING",
+  "scope": "Read-only visual contract for the four functional large properties, using the existing ASSET9 L1-L5 assets. Gameplay uses its independently validated rules and state.",
+  "source_visual_spec": "config/map_f_large_property_visual_spec.json",
+  "target_placement_contract": {
+    "authority_path": "config/asset_style_contract_r2.json",
+    "revision": "ASSET6-R3-GRASS-AND-SHARED-SPECIALS",
+    "status": "R3_RULES_FROZEN_ASSET7_RUNTIME_ADAPTATION",
+    "required_footprint_cells": [
+      2,
+      2
+    ],
+    "frontage_cells": 2,
+    "depth_cells": 2,
+    "road_cells_included": false,
+    "road_landing_bindings": 2,
+    "ownership_units": 1,
+    "production_gate": "Old 2x1 models, regional special variants, V5 fallback geometry, and unreviewed bulk art remain disallowed.",
+    "validation": "research/validation-work/ASSET6-R3-runtime-result.json"
+  },
+  "map_layout": "res://data/map-f-v3.json",
+  "global_rules": {
+    "lot_size": "LARGE_TWO_TILE",
+    "lot_size_runtime_compatibility": "LARGE_TWO_TILE remains the transaction enum for two road landings; every large property uses four visual cells.",
+    "type_selection": "Existing large-property transaction writes building_state.type; an empty lot has no building visual.",
+    "level_selection": "Validated gameplay building_state.level selects L1 through L5; unbuilt L0 has no model.",
+    "model_selection_key": [
+      "building_state.type",
+      "building_state.level"
+    ],
+    "zone_selection": "property.zone is retained for environment and metadata only, never for large-special model or material selection.",
+    "empty_lot": "level <= 0 renders plain green lawn with no building or RegionalLotProp; ownership markers may remain.",
+    "bankrupt_retained_building": "owner_id < 0 does not remove a retained type plus positive level; render the building as unowned.",
+    "placement": "Root the candidate at the declared lot center, use only visual_lot_cell_ids, and orient by declared entrance_faces/presentation metadata. The GLB root stays upright; only a quarter-turn yaw may face the RoadFrontAnchor toward the road.",
+    "lod_selection": "Use lod0 outside OVERVIEW and lod1 in OVERVIEW. LOD changes presentation only and never alter type, level, property state, or model selection by zone.",
+    "road_clearance": "The candidate XZ bounds must not overlap a walkable road cell; entrance frontage remains visually open.",
+    "camera_review": [
+      "OVERVIEW",
+      "LEFT",
+      "CENTER",
+      "RIGHT"
+    ],
+    "forbidden": [
+      "Preassigning a type to an empty lot",
+      "Selecting a large-special asset by zone or connector position",
+      "Calling reused V5 development geometry final or level-specific art",
+      "Mutating gameplay, lot metadata, camera controls, or player state from this contract"
+    ]
+  },
+  "asset7_geometry_contract": {
+    "runtime_levels": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "art_only_levels": [],
+    "root": "GLB scene root is upright with zero pitch, roll, or shear.",
+    "road_front_anchor": "Exactly one Node3D named RoadFrontAnchor exists at local front -Z.",
+    "footprint_meters": [
+      2.4,
+      2.4
+    ],
+    "maximum_lot_meters": [
+      2.5,
+      2.5
+    ],
+    "cross_region_rule": "The same type plus runtime level plus LOD selects the same source asset in every region."
+  },
+  "candidates": [
+    {
+      "type": "ENERGY_CENTER",
+      "engine_asset": "res://assets/buildings/asset9/energy-L1-lod0.glb",
+      "expected_root": "GLTF_SCENE_ROOT_UPRIGHT",
+      "level_assets": {
+        "1": "res://assets/buildings/asset9/energy-L1-lod0.glb",
+        "2": "res://assets/buildings/asset9/energy-L2-lod0.glb",
+        "3": "res://assets/buildings/asset9/energy-L3-lod0.glb",
+        "4": "res://assets/buildings/asset9/energy-L4-lod0.glb",
+        "5": "res://assets/buildings/asset9/energy-L5-lod0.glb"
+      },
+      "lod_assets": {
+        "1": {
+          "lod0": "res://assets/buildings/asset9/energy-L1-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/energy-L1-lod1.glb"
+        },
+        "2": {
+          "lod0": "res://assets/buildings/asset9/energy-L2-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/energy-L2-lod1.glb"
+        },
+        "3": {
+          "lod0": "res://assets/buildings/asset9/energy-L3-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/energy-L3-lod1.glb"
+        },
+        "4": {
+          "lod0": "res://assets/buildings/asset9/energy-L4-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/energy-L4-lod1.glb"
+        },
+        "5": {
+          "lod0": "res://assets/buildings/asset9/energy-L5-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/energy-L5-lod1.glb"
+        }
+      }
+    },
+    {
+      "type": "RESEARCH_INSTITUTE",
+      "engine_asset": "res://assets/buildings/asset9/research-L1-lod0.glb",
+      "expected_root": "GLTF_SCENE_ROOT_UPRIGHT",
+      "level_assets": {
+        "1": "res://assets/buildings/asset9/research-L1-lod0.glb",
+        "2": "res://assets/buildings/asset9/research-L2-lod0.glb",
+        "3": "res://assets/buildings/asset9/research-L3-lod0.glb",
+        "4": "res://assets/buildings/asset9/research-L4-lod0.glb",
+        "5": "res://assets/buildings/asset9/research-L5-lod0.glb"
+      },
+      "lod_assets": {
+        "1": {
+          "lod0": "res://assets/buildings/asset9/research-L1-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/research-L1-lod1.glb"
+        },
+        "2": {
+          "lod0": "res://assets/buildings/asset9/research-L2-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/research-L2-lod1.glb"
+        },
+        "3": {
+          "lod0": "res://assets/buildings/asset9/research-L3-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/research-L3-lod1.glb"
+        },
+        "4": {
+          "lod0": "res://assets/buildings/asset9/research-L4-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/research-L4-lod1.glb"
+        },
+        "5": {
+          "lod0": "res://assets/buildings/asset9/research-L5-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/research-L5-lod1.glb"
+        }
+      }
+    },
+    {
+      "type": "COMMERCIAL_CENTER",
+      "engine_asset": "res://assets/buildings/asset9/commerce-L1-lod0.glb",
+      "expected_root": "GLTF_SCENE_ROOT_UPRIGHT",
+      "level_assets": {
+        "1": "res://assets/buildings/asset9/commerce-L1-lod0.glb",
+        "2": "res://assets/buildings/asset9/commerce-L2-lod0.glb",
+        "3": "res://assets/buildings/asset9/commerce-L3-lod0.glb",
+        "4": "res://assets/buildings/asset9/commerce-L4-lod0.glb",
+        "5": "res://assets/buildings/asset9/commerce-L5-lod0.glb"
+      },
+      "lod_assets": {
+        "1": {
+          "lod0": "res://assets/buildings/asset9/commerce-L1-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/commerce-L1-lod1.glb"
+        },
+        "2": {
+          "lod0": "res://assets/buildings/asset9/commerce-L2-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/commerce-L2-lod1.glb"
+        },
+        "3": {
+          "lod0": "res://assets/buildings/asset9/commerce-L3-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/commerce-L3-lod1.glb"
+        },
+        "4": {
+          "lod0": "res://assets/buildings/asset9/commerce-L4-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/commerce-L4-lod1.glb"
+        },
+        "5": {
+          "lod0": "res://assets/buildings/asset9/commerce-L5-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/commerce-L5-lod1.glb"
+        }
+      }
+    },
+    {
+      "type": "PARK",
+      "engine_asset": "res://assets/buildings/asset9/park-L1-lod0.glb",
+      "expected_root": "GLTF_SCENE_ROOT_UPRIGHT",
+      "level_assets": {
+        "1": "res://assets/buildings/asset9/park-L1-lod0.glb",
+        "2": "res://assets/buildings/asset9/park-L2-lod0.glb",
+        "3": "res://assets/buildings/asset9/park-L3-lod0.glb",
+        "4": "res://assets/buildings/asset9/park-L4-lod0.glb",
+        "5": "res://assets/buildings/asset9/park-L5-lod0.glb"
+      },
+      "lod_assets": {
+        "1": {
+          "lod0": "res://assets/buildings/asset9/park-L1-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/park-L1-lod1.glb"
+        },
+        "2": {
+          "lod0": "res://assets/buildings/asset9/park-L2-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/park-L2-lod1.glb"
+        },
+        "3": {
+          "lod0": "res://assets/buildings/asset9/park-L3-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/park-L3-lod1.glb"
+        },
+        "4": {
+          "lod0": "res://assets/buildings/asset9/park-L4-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/park-L4-lod1.glb"
+        },
+        "5": {
+          "lod0": "res://assets/buildings/asset9/park-L5-lod0.glb",
+          "lod1": "res://assets/buildings/asset9/park-L5-lod1.glb"
+        }
+      }
+    }
+  ],
+  "development_limit": "All four existing types select ASSET9 L1-L5 by actual gameplay level. No region-dependent model. Resource presence and headless checks do not prove final visual quality.",
+  "historical_source_boundaries": "ART-22 and ART-24 source-bounded pairs remain historical evidence records. R3 supersedes their regional selection behavior without retracting their source facts.",
+  "not_approved": [
+    "Final art or release-ready art",
+    "Official asset claim or license approval",
+    "Regional large-special runtime variants",
+    "Interactive GUI/CU test",
+    "Gameplay or visual-runtime state mutation"
+  ],
+  "economy_authority": "docs/决策/20260925-REBUILD01大型建筑五级实施.md"
+}

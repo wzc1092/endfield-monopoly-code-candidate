@@ -1,0 +1,642 @@
+[
+  {
+    "asset_id": "ASSET6-04-001",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-001-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-001-lod1.glb",
+    "minimum": [
+      -0.3125,
+      -0.075,
+      -0.15625
+    ],
+    "maximum": [
+      0.3125,
+      0.0,
+      0.15625
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-002",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-002-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-002-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.0625
+    ],
+    "maximum": [
+      0.3125,
+      0.225,
+      0.0625
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-003",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-003-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-003-lod1.glb",
+    "minimum": [
+      -0.1125,
+      0.0,
+      -0.03825
+    ],
+    "maximum": [
+      0.06075,
+      0.225,
+      0.1125
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-004",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-004-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-004-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.1875
+    ],
+    "maximum": [
+      0.3125,
+      0.15,
+      0.1875
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-005",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-005-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-005-lod1.glb",
+    "minimum": [
+      -0.356647,
+      0.0,
+      -0.15625
+    ],
+    "maximum": [
+      0.356647,
+      0.375,
+      0.15625
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-006",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-006-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-006-lod1.glb",
+    "minimum": [
+      -0.338919,
+      -0.0055,
+      -0.135
+    ],
+    "maximum": [
+      0.345526,
+      0.2695,
+      0.135
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-007",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-007-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-007-lod1.glb",
+    "minimum": [
+      -0.148603,
+      0.015,
+      -0.15625
+    ],
+    "maximum": [
+      0.148603,
+      0.39,
+      0.15625
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-008",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-008-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-008-lod1.glb",
+    "minimum": [
+      -0.1875,
+      0.0,
+      -0.125
+    ],
+    "maximum": [
+      0.1875,
+      0.075,
+      0.125
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-009",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-009-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-009-lod1.glb",
+    "minimum": [
+      -0.075,
+      0.0,
+      -0.0495
+    ],
+    "maximum": [
+      0.075,
+      0.1,
+      0.0495
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-010",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-010-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-010-lod1.glb",
+    "minimum": [
+      -0.15105,
+      -0.004,
+      -0.121
+    ],
+    "maximum": [
+      0.142134,
+      0.196,
+      0.10725
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-011",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-011-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-011-lod1.glb",
+    "minimum": [
+      -0.2875,
+      0.009,
+      -0.07425
+    ],
+    "maximum": [
+      0.2875,
+      0.20925,
+      0.07425
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-012",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-012-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-012-lod1.glb",
+    "minimum": [
+      -0.14875,
+      0.0675,
+      -0.09625
+    ],
+    "maximum": [
+      0.1305,
+      0.207,
+      0.1305
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-013",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-013-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-013-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.055
+    ],
+    "maximum": [
+      0.3125,
+      0.275,
+      0.055
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-016",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-016-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-016-lod1.glb",
+    "minimum": [
+      -0.275,
+      0.0,
+      -0.0375
+    ],
+    "maximum": [
+      0.275,
+      0.2,
+      0.0375
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-017",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-017-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-017-lod1.glb",
+    "minimum": [
+      -0.096,
+      0.0,
+      -0.098
+    ],
+    "maximum": [
+      0.098,
+      0.2,
+      0.096
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-018",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-018-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-018-lod1.glb",
+    "minimum": [
+      -0.25,
+      0.0,
+      -0.178125
+    ],
+    "maximum": [
+      0.25,
+      0.125,
+      0.1875
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-019",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-019-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-019-lod1.glb",
+    "minimum": [
+      -0.34375,
+      0.0,
+      -0.1875
+    ],
+    "maximum": [
+      0.34375,
+      0.865,
+      0.1875
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-021",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-021-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-021-lod1.glb",
+    "minimum": [
+      -0.3125,
+      -0.05,
+      -0.15625
+    ],
+    "maximum": [
+      0.3125,
+      0.0,
+      0.15625
+    ]
+  },
+  {
+    "asset_id": "ASSET6-04-022",
+    "region": "VALLEY_IV",
+    "lod0": "res://assets/environment/asset7/ASSET6-04-022-lod0.glb",
+    "lod1": "res://assets/environment/asset7/ASSET6-04-022-lod1.glb",
+    "minimum": [
+      -0.100795,
+      0.045,
+      -0.1125
+    ],
+    "maximum": [
+      0.100795,
+      0.2295,
+      0.100795
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_001",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_001-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_001-lod1.glb",
+    "minimum": [
+      -0.3125,
+      -0.098,
+      -0.15625
+    ],
+    "maximum": [
+      0.3125,
+      0.002,
+      0.15625
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_002",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_002-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_002-lod1.glb",
+    "minimum": [
+      -0.3125,
+      -0.098,
+      -0.3125
+    ],
+    "maximum": [
+      0.3125,
+      0.002,
+      0.3125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_003",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_003-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_003-lod1.glb",
+    "minimum": [
+      -0.15625,
+      0.0,
+      -0.078125
+    ],
+    "maximum": [
+      0.15625,
+      0.1,
+      0.078125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_004",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_004-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_004-lod1.glb",
+    "minimum": [
+      -0.3125,
+      -0.098,
+      -0.3125
+    ],
+    "maximum": [
+      0.3125,
+      0.002,
+      0.3125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_006",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_006-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_006-lod1.glb",
+    "minimum": [
+      -0.234375,
+      -0.196,
+      -0.15
+    ],
+    "maximum": [
+      0.234375,
+      0.004,
+      0.123438
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_007",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_007-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_007-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.3125
+    ],
+    "maximum": [
+      0.3125,
+      0.1,
+      0.3125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_008",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_008-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_008-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.078125
+    ],
+    "maximum": [
+      0.3125,
+      0.25,
+      0.078125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_009",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_009-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_009-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.148438
+    ],
+    "maximum": [
+      0.3125,
+      0.125,
+      0.15625
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_010",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_010-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_010-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.1875
+    ],
+    "maximum": [
+      0.3125,
+      0.125,
+      0.1875
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_011",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_011-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_011-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.1875
+    ],
+    "maximum": [
+      0.3125,
+      0.475,
+      0.1875
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_012",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_012-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_012-lod1.glb",
+    "minimum": [
+      -0.275,
+      0.0,
+      -0.0375
+    ],
+    "maximum": [
+      0.275,
+      0.1875,
+      0.0375
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_013",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_013-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_013-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.0725
+    ],
+    "maximum": [
+      0.3125,
+      0.175,
+      0.125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_014",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_014-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_014-lod1.glb",
+    "minimum": [
+      -0.145008,
+      -0.006,
+      -0.099
+    ],
+    "maximum": [
+      0.136448,
+      0.144,
+      0.09225
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_015",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_015-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_015-lod1.glb",
+    "minimum": [
+      -0.054,
+      0.0,
+      -0.050625
+    ],
+    "maximum": [
+      0.054,
+      0.35,
+      0.050625
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_016",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_016-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_016-lod1.glb",
+    "minimum": [
+      -0.261741,
+      0.0,
+      -0.215
+    ],
+    "maximum": [
+      0.256391,
+      0.6875,
+      0.205
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_017",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_017-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_017-lod1.glb",
+    "minimum": [
+      -0.090625,
+      0.0,
+      -0.04875
+    ],
+    "maximum": [
+      0.090625,
+      0.15,
+      0.04875
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_018",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_018-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_018-lod1.glb",
+    "minimum": [
+      -0.1125,
+      0.0,
+      -0.09
+    ],
+    "maximum": [
+      0.1125,
+      0.4185,
+      0.09
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_019",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_019-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_019-lod1.glb",
+    "minimum": [
+      -0.15,
+      0.0,
+      -0.1375
+    ],
+    "maximum": [
+      0.15,
+      0.178,
+      0.1375
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_020",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_020-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_020-lod1.glb",
+    "minimum": [
+      -0.625,
+      0.024375,
+      -0.125
+    ],
+    "maximum": [
+      0.625,
+      0.8125,
+      0.125
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_021",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_021-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_021-lod1.glb",
+    "minimum": [
+      -0.46875,
+      0.016875,
+      -0.1375
+    ],
+    "maximum": [
+      0.46875,
+      0.523125,
+      0.1375
+    ]
+  },
+  {
+    "asset_id": "WL_ENV_022",
+    "region": "WULING",
+    "lod0": "res://assets/environment/asset7/WL_ENV_022-lod0.glb",
+    "lod1": "res://assets/environment/asset7/WL_ENV_022-lod1.glb",
+    "minimum": [
+      -0.3125,
+      0.0,
+      -0.078125
+    ],
+    "maximum": [
+      0.3125,
+      0.1,
+      0.078125
+    ]
+  }
+]

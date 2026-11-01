@@ -1,0 +1,296 @@
+{
+  "schema": "map-f-first-match-rules/1",
+  "status": "PROJECT_MAPPING_FROM_PROPOSAL_02",
+  "map_baseline_id": "MAP-F-V3-COMPLETE-BOARD",
+  "recommended_preset": "STANDARD",
+  "presets": {
+    "QUICK": {
+      "cash": 60000,
+      "deposit": 60000,
+      "day_limit": 15
+    },
+    "STANDARD": {
+      "cash": 100000,
+      "deposit": 100000,
+      "day_limit": 30
+    },
+    "LONG": {
+      "cash": 100000,
+      "deposit": 200000,
+      "day_limit": 50
+    }
+  },
+  "spawn": {
+    "required_player_count": 4,
+    "slots": [
+      "LEFT",
+      "LEFT",
+      "RIGHT",
+      "RIGHT"
+    ],
+    "LEFT": {
+      "current_cell_id": "F3-C04-R04",
+      "previous_cell_id": "F3-C04-R05",
+      "first_cell_id": "F3-C05-R04"
+    },
+    "RIGHT": {
+      "current_cell_id": "F3-C49-R04",
+      "previous_cell_id": "F3-C49-R05",
+      "first_cell_id": "F3-C48-R04"
+    },
+    "spawn_start_grant": 0,
+    "normal_die_pass_start_grant": 3000
+  },
+  "turn_flow": [
+    "TURN_START_CARD_WINDOW",
+    "ROLL_DIE",
+    "AUTO_MOVE",
+    "ROUTE_CHOICE_IF_NEEDED",
+    "RESOLVE_FINAL_LANDING",
+    "END_TURN",
+    "ADVANCE_DAY_AFTER_ALL_ACTIVE_PLAYERS"
+  ],
+  "movement": {
+    "lost_turn_statuses_enabled": false,
+    "event_forced_move_resolves_final_landing": true
+  },
+  "bank_service": {
+    "max_deposit_operations_per_landing": 1,
+    "max_withdraw_operations_per_landing": 1,
+    "interest_every_completed_days": 5,
+    "interest_percent": 5,
+    "no_auto_rent_withdrawal": true,
+    "no_loan": true,
+    "no_stock": true
+  },
+  "starter_cards": {
+    "hand_limit": 6,
+    "card_ids": [
+      "REMOTE_DIE",
+      "SUPER_DIE",
+      "MACHINE_WORKER",
+      "FREE",
+      "PRICE_HIKE",
+      "PORTAL"
+    ],
+    "research_grant_allowed_ids": [
+      "REMOTE_DIE",
+      "SUPER_DIE",
+      "MACHINE_WORKER",
+      "FREE",
+      "PRICE_HIKE",
+      "PORTAL"
+    ],
+    "card_shop_offer_ids": [
+      "REMOTE_DIE",
+      "MACHINE_WORKER",
+      "PORTAL"
+    ],
+    "card_shop_prices": {
+      "REMOTE_DIE": 800,
+      "SUPER_DIE": 1200,
+      "MACHINE_WORKER": 1500,
+      "FREE": 1000,
+      "PRICE_HIKE": 1200,
+      "PORTAL": 1400
+    },
+    "play": {
+      "REMOTE_DIE": {
+        "kind": "FORCED_DIE",
+        "timing": "TURN_START",
+        "min": 1,
+        "max": 6
+      },
+      "SUPER_DIE": {
+        "kind": "FORCED_DIE",
+        "timing": "TURN_START",
+        "min": 1,
+        "max": 12
+      },
+      "MACHINE_WORKER": {
+        "kind": "FREE_STANDARD_UPGRADE",
+        "timing": "TURN_START"
+      },
+      "FREE": {
+        "kind": "RENT_REACTION",
+        "timing": "RENT_DUE"
+      },
+      "PRICE_HIKE": {
+        "kind": "NEXT_STANDARD_RENT_BONUS",
+        "timing": "TURN_START",
+        "percent": 50
+      },
+      "PORTAL": {
+        "kind": "FUNCTION_PORTAL",
+        "timing": "TURN_START"
+      }
+    }
+  },
+  "road_effects": {
+    "magic_house_choice_ids": [
+      "MAGIC_SUPPLY_CASH",
+      "MAGIC_FREE_CARD"
+    ],
+    "random_event_effect_ids": [
+      "EVENT_SUPPLY_CASH",
+      "EVENT_MAINTENANCE_COST",
+      "EVENT_REMOTE_DIE"
+    ],
+    "effects": {
+      "MAGIC_SUPPLY_CASH": {
+        "kind": "CASH",
+        "delta": 1200,
+        "label": "补给兑现 +1200"
+      },
+      "MAGIC_FREE_CARD": {
+        "kind": "CARD",
+        "card_id": "FREE",
+        "label": "获得免费卡"
+      },
+      "EVENT_SUPPLY_CASH": {
+        "kind": "CASH",
+        "delta": 800,
+        "label": "临时补给 +800"
+      },
+      "EVENT_MAINTENANCE_COST": {
+        "kind": "CASH",
+        "delta": -400,
+        "label": "设备维护 -400"
+      },
+      "EVENT_REMOTE_DIE": {
+        "kind": "CARD",
+        "card_id": "REMOTE_DIE",
+        "label": "获得遥控骰子"
+      }
+    },
+    "deferred_effect_kinds": [
+      "TELEPORT",
+      "PLAYER_TARGET",
+      "PROPERTY_TARGET"
+    ]
+  },
+  "standard_property": {
+    "purchase_build_level": 1,
+    "max_level": 3,
+    "tier_assignment": {
+      "OUTER_PROPERTY_ID_CONTAINS": "-OUT-",
+      "OUTER_TIER": "T1",
+      "INNER_BT_TIER": "T2",
+      "INNER_EW_TIER": "T3"
+    },
+    "tiers": {
+      "T1": {
+        "purchase": 1600,
+        "upgrade": [
+          1600,
+          3200
+        ],
+        "rent": [
+          400,
+          1100,
+          2800
+        ]
+      },
+      "T2": {
+        "purchase": 1680,
+        "upgrade": [
+          1680,
+          3360
+        ],
+        "rent": [
+          420,
+          1200,
+          3000
+        ]
+      },
+      "T3": {
+        "purchase": 2400,
+        "upgrade": [
+          2400,
+          4800
+        ],
+        "rent": [
+          600,
+          1600,
+          3600
+        ]
+      }
+    }
+  },
+  "large_property": {
+    "purchase": 6000,
+    "build": 6000,
+    "upgrade": [
+      4000,
+      8000,
+      12000,
+      16000
+    ],
+    "max_level": 5,
+    "available_types": [
+      "COMMERCIAL_CENTER",
+      "ENERGY_CENTER",
+      "RESEARCH_INSTITUTE",
+      "PARK"
+    ],
+    "effects": {
+      "COMMERCIAL_CENTER": {
+        "standard_rent_bonus_percent": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      "ENERGY_CENTER": {
+        "own_turn_start_cash": [
+          600,
+          1200,
+          1800,
+          2400,
+          3000
+        ]
+      },
+      "RESEARCH_INSTITUTE": {
+        "own_turns_per_card": 3,
+        "card_grant": "RANDOM_STARTER_CARD"
+      },
+      "PARK": {
+        "next_rent_discount_percent": [
+          25,
+          50,
+          75,
+          85,
+          90
+        ]
+      }
+    },
+    "deferred_types": [
+      "GRAND_HOTEL",
+      "ESTATE_COMPANY",
+      "BOOKSTORE"
+    ]
+  },
+  "character_talents": {
+    "status": "PROJECT_ADAPTATION_FROM_LEGACY_PROFILE_CANDIDATES_20260922",
+    "陈千语": {
+      "standard_rent_percent": 120,
+      "display": "自有普通据点收取租金时 +20%"
+    },
+    "佩丽卡": {
+      "negate_negative_cash_road_effect": true,
+      "display": "免除道路随机事件的负现金效果"
+    },
+    "提弗洛斯": {
+      "card_shop_price_percent": 80,
+      "card_shop_exit_grant": "RANDOM_STARTER_CARD_IF_HAND_SPACE",
+      "display": "卡店八折；离开卡店时手牌未满获得一张随机首局卡"
+    },
+    "管理员": {
+      "portal_grant": "SUPER_DIE_IF_HAND_SPACE",
+      "free_rent_grant": "REMOTE_DIE_IF_HAND_SPACE",
+      "display": "随意门成功后补超级骰子；免费卡免租后补遥控骰子（均需手牌未满）"
+    }
+  }
+}

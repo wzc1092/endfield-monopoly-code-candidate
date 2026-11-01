@@ -1,0 +1,79 @@
+{
+  "schema": "map-f-divine-registry/1",
+  "scope": "LIFECYCLE_ONLY_EFFECTS_NOT_IMPLEMENTED",
+  "source": "research/R04C-reviewed/runtime_bindings.json",
+  "name_source": "research/R04C-reviewed/final_assignments.json",
+  "max_live_entities": 4,
+  "profiles": [
+    {
+      "profile_id": "WEALTH",
+      "canonical_identity_id": "ef:akekuri",
+      "display_name": "秋栗",
+      "move_gates": 3,
+      "max_generations": 2
+    },
+    {
+      "profile_id": "POVERTY",
+      "canonical_identity_id": "ef:antal",
+      "display_name": "安塔尔",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "FORTUNE",
+      "canonical_identity_id": "ef:dapan",
+      "display_name": "大潘",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "DECLINE",
+      "canonical_identity_id": "ef:yvonne",
+      "display_name": "伊冯",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "ANGEL",
+      "canonical_identity_id": "ef:ardelia",
+      "display_name": "艾尔黛拉",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "DEMON",
+      "canonical_identity_id": "ef:laevatain",
+      "display_name": "莱万汀",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "LAND",
+      "canonical_identity_id": "ef:tangtang",
+      "display_name": "汤汤",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "CONFUSION",
+      "canonical_identity_id": "ef:fluorite",
+      "display_name": "萤石",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "MARTIAL",
+      "canonical_identity_id": "ef:mifu",
+      "display_name": "弭弗",
+      "move_gates": 3,
+      "max_generations": 1
+    },
+    {
+      "profile_id": "FEROCITY",
+      "canonical_identity_id": "ef:rossi",
+      "display_name": "洛茜",
+      "move_gates": 3,
+      "max_generations": 2
+    }
+  ]
+}

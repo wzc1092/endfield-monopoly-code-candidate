@@ -1,0 +1,14 @@
+{
+  "schema": "map-f-legacy-property-identity-manifest/1",
+  "contract_id": "MAP-F-V3-REBUILD01-DENSITY",
+  "legacy_layout_version": "3.2.0",
+  "property_count": 83,
+  "standard_property_count": 72,
+  "large_property_count": 11,
+  "property_ids": [
+    "LP3-C-IN-B-01", "LP3-C-IN-E-01", "LP3-C-IN-T-01", "LP3-L-IN-B-01", "LP3-L-IN-T-01", "LP3-L-OUT-B-01", "LP3-L-OUT-B-02", "LP3-L-OUT-T-01", "LP3-L-OUT-W-01", "LP3-R-OUT-B-01", "LP3-R-OUT-T-01",
+    "P3-C-IN-B-01", "P3-C-IN-B-02", "P3-C-IN-B-03", "P3-C-IN-B-04", "P3-C-IN-B-05", "P3-C-IN-B-06", "P3-C-IN-E-01", "P3-C-IN-E-02", "P3-C-IN-T-01", "P3-C-IN-T-02", "P3-C-IN-T-03", "P3-C-IN-T-04", "P3-C-IN-T-05", "P3-C-IN-T-06", "P3-C-IN-W-01", "P3-C-IN-W-02",
+    "P3-L-IN-B-01", "P3-L-IN-B-02", "P3-L-IN-B-03", "P3-L-IN-B-04", "P3-L-IN-B-05", "P3-L-IN-E-01", "P3-L-IN-E-02", "P3-L-IN-E-03", "P3-L-IN-T-01", "P3-L-IN-T-02", "P3-L-IN-T-03", "P3-L-IN-T-04", "P3-L-IN-T-05", "P3-L-OUT-B-01", "P3-L-OUT-B-02", "P3-L-OUT-B-03", "P3-L-OUT-B-04", "P3-L-OUT-T-01", "P3-L-OUT-T-02", "P3-L-OUT-T-03", "P3-L-OUT-T-04", "P3-L-OUT-W-01", "P3-L-OUT-W-02", "P3-L-OUT-W-03", "P3-L-OUT-W-04", "P3-L-OUT-W-05", "P3-L-OUT-W-06", "P3-L-OUT-W-07",
+    "P3-R-IN-B-01", "P3-R-IN-B-02", "P3-R-IN-B-03", "P3-R-IN-B-04", "P3-R-IN-B-05", "P3-R-IN-T-01", "P3-R-IN-T-02", "P3-R-IN-T-03", "P3-R-OUT-B-01", "P3-R-OUT-B-02", "P3-R-OUT-B-03", "P3-R-OUT-B-04", "P3-R-OUT-B-05", "P3-R-OUT-B-06", "P3-R-OUT-E-01", "P3-R-OUT-E-02", "P3-R-OUT-E-03", "P3-R-OUT-E-04", "P3-R-OUT-E-05", "P3-R-OUT-E-06", "P3-R-OUT-E-07", "P3-R-OUT-E-08", "P3-R-OUT-E-09", "P3-R-OUT-T-01", "P3-R-OUT-T-02", "P3-R-OUT-T-03", "P3-R-OUT-T-04", "P3-R-OUT-T-05"
+  ]
+}

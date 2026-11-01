@@ -1,0 +1,1957 @@
+[
+  {
+    "path": "game/data/asset7_environment.json",
+    "bytes": 13912,
+    "sha256": "de2590a601e1329c3afa09525a0a65dd3088d8ddf235fafe983ec6e40784a805"
+  },
+  {
+    "path": "game/data/compressed-reference-r8-observed-paths.json",
+    "bytes": 3755656,
+    "sha256": "97cd0226ff5bd0ead8d5f11f99fa749cb93ceb7805fb9b01e7682a81d1669e37"
+  },
+  {
+    "path": "game/data/demo_build.json",
+    "bytes": 777,
+    "sha256": "fd847b1f1a0cb94e8ac4e8b6fa32782c00f1b51ce61812559d24f370c7d16ffd"
+  },
+  {
+    "path": "game/data/demo_rules.json",
+    "bytes": 5009,
+    "sha256": "7c59b3ee0e66553ab98cd0c4f393a0b1175183b15b117c084d011590d6b41eb2"
+  },
+  {
+    "path": "game/data/industrial-iu28-assets.json",
+    "bytes": 3473,
+    "sha256": "18c85326a639c5ed05cf91cbbb16d61e7c5edb200cd664bd06be765c706e29fd"
+  },
+  {
+    "path": "game/data/map-f-v3.json",
+    "bytes": 973773,
+    "sha256": "590dd26ebf408264d57b87429666039c07ca12b63126870d10b3659d06886c63"
+  },
+  {
+    "path": "game/data/map_f-v3-legacy-property-ids.json",
+    "bytes": 1650,
+    "sha256": "849ed4278020c35a4977f80559d07462ae335de22c5a883d5da1a2014888fbe7"
+  },
+  {
+    "path": "game/data/map_f_first_match_rules.json",
+    "bytes": 6724,
+    "sha256": "d959d250b7ae140b74d58fc35e88b305f17e83c9a61d028afe0ab412cef5bd13"
+  },
+  {
+    "path": "game/data/map_f_large_property_presentation_contract.json",
+    "bytes": 10026,
+    "sha256": "b25a1e1c366363580c5a340007f8e2ab7b88e3ccd9bc3e95af997c779c403963"
+  },
+  {
+    "path": "game/data/native-primitive-r8-observed-paths.json",
+    "bytes": 242866,
+    "sha256": "5c145325277a0e84b24ad77b802f2c02c83972e179ea72a1aad8b1bfe6de3119"
+  },
+  {
+    "path": "game/data/nature-r4-replacements.json",
+    "bytes": 10835,
+    "sha256": "ee442796681e83bed9e1908a7e64645e12a2c6696d0100a2bd5eb014c2a1a09b"
+  },
+  {
+    "path": "game/data/rebuild01_card_catalog.json",
+    "bytes": 3212,
+    "sha256": "65f3398af5fb10d57ba2f39d13ba6332439d2af3763bd2d19ebd3bdb304065f0"
+  },
+  {
+    "path": "game/data/rebuild01_divine_registry.json",
+    "bytes": 2057,
+    "sha256": "8be7955215d420ddb9dba4f5effb53944e7bbbbd0058b7565764d1fd2beabff4"
+  },
+  {
+    "path": "game/data/scenery-source-register.json",
+    "bytes": 51150,
+    "sha256": "98c975d1444ad50db1078b68b0f7d9646011fc6ba46f54f0abbfb561eb81e77f"
+  },
+  {
+    "path": "game/data/static-mesh-merge-r8-observed-paths.json",
+    "bytes": 2171936,
+    "sha256": "a446b241cea6d4c57251291ae3ac72d10af3b28ccdfd5e88e6404b8ca743efb1"
+  },
+  {
+    "path": "game/data/unit-box-r8-observed-paths.json",
+    "bytes": 210452,
+    "sha256": "896e4834abca9e690c12ad98af39470f0dcda1bdf60847364a0a9d52af948670"
+  },
+  {
+    "path": "game/export_presets.cfg",
+    "bytes": 253513,
+    "sha256": "1e71c5941c4f748d4671d99bba08e022cf3989bb2594200ee8af7c8322a9dff8"
+  },
+  {
+    "path": "game/map_f_playable.tscn",
+    "bytes": 291,
+    "sha256": "a753aff19ddf816b848766547f6be6e4c1d9c2105d5fedd71c0d8af5ee3e627d"
+  },
+  {
+    "path": "game/map_f_visual.tscn",
+    "bytes": 191,
+    "sha256": "86229f6df83f103fb32b5c6e2e4268cf745a65ce9a546b8ea696257136319085"
+  },
+  {
+    "path": "game/map_f_visual_bridge.tscn",
+    "bytes": 200,
+    "sha256": "797166476258b97d91e17db53a2c7d36d4564a4e73967961bc6693c67572219f"
+  },
+  {
+    "path": "game/project.godot",
+    "bytes": 770,
+    "sha256": "0bdba11e5d7b408dae5860b86d812489daf8519f9828c752945032feacdc61e2"
+  },
+  {
+    "path": "game/scripts/character_staging.gd",
+    "bytes": 5628,
+    "sha256": "e88b9c88f68de2b1f968e00542c38647da744ec69d9453e816671439a8020532"
+  },
+  {
+    "path": "game/scripts/character_staging.gd.uid",
+    "bytes": 20,
+    "sha256": "7583ba01ece4cf318b3593073e78da06bd9f26555db485d1ee098ce003c6a01e"
+  },
+  {
+    "path": "game/scripts/game_state.gd",
+    "bytes": 77788,
+    "sha256": "556900210f0b51447897ec84feda35820625527786f9610fe4e1b64fafa96c13"
+  },
+  {
+    "path": "game/scripts/game_state.gd.uid",
+    "bytes": 20,
+    "sha256": "4106eef06d73a16e65b2fcff58ea7c53e649b404f3d0702551a831bccb849dc0"
+  },
+  {
+    "path": "game/scripts/local_character_presenter.gd",
+    "bytes": 4399,
+    "sha256": "e0bbbbd8c4b725eee6724acc2af3aedbaae5804d45cd4dc461ed89bfb9ab810b"
+  },
+  {
+    "path": "game/scripts/local_character_presenter.gd.uid",
+    "bytes": 20,
+    "sha256": "fe63651995cb039c76fa7b5a881b983261a2fc42af61e90f405ebef7d705d4c6"
+  },
+  {
+    "path": "game/scripts/main.gd",
+    "bytes": 19228,
+    "sha256": "013d3f1165f5c277862018e27e3f32787aea887d0d7614657c881aca16a6921b"
+  },
+  {
+    "path": "game/scripts/main.gd.uid",
+    "bytes": 20,
+    "sha256": "1ff44f3cded67e44f24867d55308667a22188cee84970227ef185f969dd07964"
+  },
+  {
+    "path": "game/scripts/map_f_3d_preview_panel.gd",
+    "bytes": 6851,
+    "sha256": "38401e96fb02c738d1cd0293a9036108e019850f271dab447a5863114a0f7c18"
+  },
+  {
+    "path": "game/scripts/map_f_3d_preview_panel.gd.uid",
+    "bytes": 20,
+    "sha256": "00fe88d22955dbf0f727553f2904a59c084ab650cc5d0025f90e045164254535"
+  },
+  {
+    "path": "game/scripts/map_f_action_toast.gd",
+    "bytes": 2951,
+    "sha256": "069b9e3a5c9618eef80d4fc50bdc7299086882b15654208a4dfa1a1a70b552e7"
+  },
+  {
+    "path": "game/scripts/map_f_action_toast.gd.uid",
+    "bytes": 20,
+    "sha256": "db88f27b69afc5492799c266ec73fb29ed9d6cf7a59c5ba4f31fca611d56c661"
+  },
+  {
+    "path": "game/scripts/map_f_audio_director.gd",
+    "bytes": 13399,
+    "sha256": "13ba596d2c6e1f1efe011d177d544a77b39805d6b0f984f63c4d44b020602f18"
+  },
+  {
+    "path": "game/scripts/map_f_audio_director.gd.uid",
+    "bytes": 20,
+    "sha256": "4a414bdd58ff670a00252c54cf19c28f986da6f04abcd5561fba4965dcc87983"
+  },
+  {
+    "path": "game/scripts/map_f_bank_service.gd",
+    "bytes": 3370,
+    "sha256": "0592a7d1b9ca5b3ceb350e0d52ec4feb2c9b34aa72c909cd72fb3479704ca001"
+  },
+  {
+    "path": "game/scripts/map_f_bank_service.gd.uid",
+    "bytes": 20,
+    "sha256": "1096425e1664f7146ef66bf3ec4405900ddfc5c0157020042e3a06778de4a072"
+  },
+  {
+    "path": "game/scripts/map_f_basic_card_result.gd",
+    "bytes": 3317,
+    "sha256": "fb93b82dc89aa4d278aad89918e6cada1d8e44831c558d12fe4ad6a6879b2070"
+  },
+  {
+    "path": "game/scripts/map_f_basic_card_result.gd.uid",
+    "bytes": 20,
+    "sha256": "31b205eaa90a8f4c084772ba9d2a85cba184cf6fe4125356cb5c22627906457d"
+  },
+  {
+    "path": "game/scripts/map_f_board_view.gd",
+    "bytes": 6433,
+    "sha256": "a9d243d56ee1d28b591617e72c5eaddcd2498617859ad36bca90dd9005ea7ec6"
+  },
+  {
+    "path": "game/scripts/map_f_board_view.gd.uid",
+    "bytes": 20,
+    "sha256": "65bbcb8c45dc465d8adfa918d6851b87d1a668e969cd062aabc678ee684fab34"
+  },
+  {
+    "path": "game/scripts/map_f_building_finish.gd",
+    "bytes": 2616,
+    "sha256": "12f247f46c63836de391ec1f75241856c1fc11e491d75b8d6db1519feb388b80"
+  },
+  {
+    "path": "game/scripts/map_f_building_finish.gd.uid",
+    "bytes": 20,
+    "sha256": "4d4ee3e88787f1936bae410afe6ac779f2ff9d355248237bcaba59e785104563"
+  },
+  {
+    "path": "game/scripts/map_f_building_preview.gd",
+    "bytes": 3188,
+    "sha256": "8529684ea77fe9d799c9bc7c9074d3b2466abb4ac584dc15f76771befd5aaa8b"
+  },
+  {
+    "path": "game/scripts/map_f_building_preview.gd.uid",
+    "bytes": 20,
+    "sha256": "fb96a29bdb273424967a85accf7bd583d636259f93b6f841d75ad8d1697aec3d"
+  },
+  {
+    "path": "game/scripts/map_f_card_inventory.gd",
+    "bytes": 2219,
+    "sha256": "724a440174d0d6e97f7aa19cac894796b7003b5ca7525da36c7d4256feba8b2d"
+  },
+  {
+    "path": "game/scripts/map_f_card_inventory.gd.uid",
+    "bytes": 19,
+    "sha256": "d3351daf4b54a70567a53209b0ff539673ff0fc653f8ea008723d2f5459f5db2"
+  },
+  {
+    "path": "game/scripts/map_f_card_shop.gd",
+    "bytes": 2104,
+    "sha256": "5deb27f56f3362719c28a6d59290969aa71521abe0e2087029602aec5f0a1de5"
+  },
+  {
+    "path": "game/scripts/map_f_card_shop.gd.uid",
+    "bytes": 20,
+    "sha256": "69308c4ff383311e414bccd15885968097b1287b475a63c8f3fee4ecac720ee2"
+  },
+  {
+    "path": "game/scripts/map_f_card_supply.gd",
+    "bytes": 18528,
+    "sha256": "711a8c705da43474f2b8a4b854f33dd6a063818da03ecc409eb13d0df9bb789b"
+  },
+  {
+    "path": "game/scripts/map_f_card_supply.gd.uid",
+    "bytes": 19,
+    "sha256": "933d1e352dbb5fca88f2b1f9c00e10221b391c6c716c09d3ff5077f959b3a2aa"
+  },
+  {
+    "path": "game/scripts/map_f_card_tile.gd",
+    "bytes": 3547,
+    "sha256": "fa618661726bb9eed041b7edf9cc39342b8697192db02201a9d40bf2ec825705"
+  },
+  {
+    "path": "game/scripts/map_f_card_tile.gd.uid",
+    "bytes": 20,
+    "sha256": "b04388ed7859c58ced25155a77cc3c0c8ac5078b3de2ba0e1bfc73f2cd95b69c"
+  },
+  {
+    "path": "game/scripts/map_f_character_stage.gd",
+    "bytes": 4372,
+    "sha256": "05c4928bb85fdeb33716edc8f70b34fc6460cdda3932a01fbf016fae4dbc8088"
+  },
+  {
+    "path": "game/scripts/map_f_character_stage.gd.uid",
+    "bytes": 20,
+    "sha256": "ba701782637eb0f86bef56f38ac7e506873784057fabcbbfbb03e770d146de8b"
+  },
+  {
+    "path": "game/scripts/map_f_compressed_reference_batches_r8.gd",
+    "bytes": 44815,
+    "sha256": "bbe835d29821267be1bb4f84f4a477b9c07241fbfefc58b59e4576c971c36859"
+  },
+  {
+    "path": "game/scripts/map_f_compressed_reference_batches_r8.gd.uid",
+    "bytes": 19,
+    "sha256": "0bf7bc319393ee8e1964c782b7838bb6c331f5c074760545317069cf2dfe7c71"
+  },
+  {
+    "path": "game/scripts/map_f_compressed_reference_install_r8.gd",
+    "bytes": 2396,
+    "sha256": "0c5599238e983cc35c85f2be3a84682648c32c839359ccf3a46c0f59fdfe6a8e"
+  },
+  {
+    "path": "game/scripts/map_f_compressed_reference_install_r8.gd.uid",
+    "bytes": 20,
+    "sha256": "b9418aab7676c2ba08b692ebf8058907ba577952ba96b32469b1405010b0b81d"
+  },
+  {
+    "path": "game/scripts/map_f_construction_effects.gd",
+    "bytes": 4067,
+    "sha256": "72291ccec22312dd928c4780bb6fb8c26b8e4b87218bcbaf9cf13ca51cab04e2"
+  },
+  {
+    "path": "game/scripts/map_f_construction_effects.gd.uid",
+    "bytes": 20,
+    "sha256": "b1773107934d1eaaf130088d3739f93e62286476e286c67f9af92156e0df3850"
+  },
+  {
+    "path": "game/scripts/map_f_control_cards.gd",
+    "bytes": 13432,
+    "sha256": "d301d94a2ad8ae52d651a429fdcbc031ae387f0f8c2f31cc9efbaeae53ac064f"
+  },
+  {
+    "path": "game/scripts/map_f_control_cards.gd.uid",
+    "bytes": 20,
+    "sha256": "84d9477a728134a93e3c504ff2bae12bb81474f5a72406a20b0b089c8f202b0a"
+  },
+  {
+    "path": "game/scripts/map_f_control_presentation.gd",
+    "bytes": 4353,
+    "sha256": "673b077609907ede61154bcc4db5a48e66709e348311dfe2011510ec92ad2c25"
+  },
+  {
+    "path": "game/scripts/map_f_control_presentation.gd.uid",
+    "bytes": 20,
+    "sha256": "3bb018f880df0bb42e2e9a7fd321c97d4bc551c33a24c823236829df955d5da0"
+  },
+  {
+    "path": "game/scripts/map_f_conveyor_material.gd",
+    "bytes": 518,
+    "sha256": "db908dead308921a0541738cc41478729b530aad7ca44d0e33463cc32123f6ce"
+  },
+  {
+    "path": "game/scripts/map_f_conveyor_material.gd.uid",
+    "bytes": 20,
+    "sha256": "f7d802232586fcf580463670836ab84606c94c6828b0bbc6b8fc4078887465fa"
+  },
+  {
+    "path": "game/scripts/map_f_day_close_result.gd",
+    "bytes": 1279,
+    "sha256": "0f42097a0cfa1b6e1df5faac151b33b314123a3ceb60d4644ba76b3679a83853"
+  },
+  {
+    "path": "game/scripts/map_f_day_close_result.gd.uid",
+    "bytes": 20,
+    "sha256": "521d21736819d8856f0043f5e1ed40a35069dad71effe81d643fbe4ce7d8066f"
+  },
+  {
+    "path": "game/scripts/map_f_design_frame.gd",
+    "bytes": 4478,
+    "sha256": "0d2945f0f46e37fb8a085cf10713cb474b5754ac6807d8ab65db14003da59687"
+  },
+  {
+    "path": "game/scripts/map_f_design_frame.gd.uid",
+    "bytes": 20,
+    "sha256": "8923dc477b65ad9476db2615c28d17f27eb7887b9bfb0a93c26dbff7dea74388"
+  },
+  {
+    "path": "game/scripts/map_f_dice_roll_overlay.gd",
+    "bytes": 1490,
+    "sha256": "577127707ee158c0f63d50e3c349f6fa6a981a626d06367b9d1696641d9125df"
+  },
+  {
+    "path": "game/scripts/map_f_dice_roll_overlay.gd.uid",
+    "bytes": 20,
+    "sha256": "fe13c17b17e78e7b13ac11ea7adc4d1191c1b3498181d70b2100ff3a8767fac9"
+  },
+  {
+    "path": "game/scripts/map_f_dice_stage.gd",
+    "bytes": 4133,
+    "sha256": "ecde92f088a78f7c7c2a8e673a4d1b0c4814cee98806f4f72acf82c859801a49"
+  },
+  {
+    "path": "game/scripts/map_f_dice_stage.gd.uid",
+    "bytes": 20,
+    "sha256": "60898cf2ab105015924678585171baa5a4afde33e0816d7fc8459912221e4982"
+  },
+  {
+    "path": "game/scripts/map_f_display_settings.gd",
+    "bytes": 14287,
+    "sha256": "29c77b3612dd77249e842810eca90892a62918f05a1df7bd962607952221f843"
+  },
+  {
+    "path": "game/scripts/map_f_display_settings.gd.uid",
+    "bytes": 20,
+    "sha256": "6e5d09eca0e5ba331483d84e070edded874c51594e83870cbd386cbb92f4274e"
+  },
+  {
+    "path": "game/scripts/map_f_district_landmarks.gd",
+    "bytes": 5343,
+    "sha256": "06a370de8bd5db266116a42db9e21193b13bfb54bc57036c3fb9be9190fae4ba"
+  },
+  {
+    "path": "game/scripts/map_f_district_landmarks.gd.uid",
+    "bytes": 20,
+    "sha256": "7c69d43d08a2be883616f0b8ac67e0c7551d8de2658ad75dff7f18a1498156f2"
+  },
+  {
+    "path": "game/scripts/map_f_district_layout.gd",
+    "bytes": 1743,
+    "sha256": "35c69a70044388bf136fa36908e4c2f2e26250a9a17e61b76f56d1ad79351986"
+  },
+  {
+    "path": "game/scripts/map_f_district_layout.gd.uid",
+    "bytes": 20,
+    "sha256": "db26be1b3b317cbc362688d5623af9edded9e1b3ed3cc04e36293feab6fffca0"
+  },
+  {
+    "path": "game/scripts/map_f_divine_effects.gd",
+    "bytes": 3314,
+    "sha256": "1f85c9fc8ddaed7c0a42986cba6e7a95d03fd09f4916c4a7f063db9125da70f9"
+  },
+  {
+    "path": "game/scripts/map_f_divine_effects.gd.uid",
+    "bytes": 20,
+    "sha256": "81b2b296fffe25ca09c0c5f700c648becb63f78aec6eed388a59e376f87dfecb"
+  },
+  {
+    "path": "game/scripts/map_f_divine_entrance.gd",
+    "bytes": 7606,
+    "sha256": "2dcf0429af033f75e2a7446b8c234a9fa2d9343b6c369b3574c63d0c1e14f728"
+  },
+  {
+    "path": "game/scripts/map_f_divine_entrance.gd.uid",
+    "bytes": 20,
+    "sha256": "3a55011577f1e9cadd70e935fc98ee9c4ea7f5640dd9761bf4704d7d4de0257a"
+  },
+  {
+    "path": "game/scripts/map_f_divine_lifecycle.gd",
+    "bytes": 17500,
+    "sha256": "480eb26e87b4b3fcad5fb0ff36d3dac7af14ded7dd4f3819f0bbd75ba684ea7c"
+  },
+  {
+    "path": "game/scripts/map_f_divine_lifecycle.gd.uid",
+    "bytes": 20,
+    "sha256": "c47a43fbb4d4451bf3b7538efe71ed5fb72677bc7b785000e6f42021cf73b900"
+  },
+  {
+    "path": "game/scripts/map_f_divine_match_adapter.gd",
+    "bytes": 15046,
+    "sha256": "59ecbbd90dd084bcfdf64483a9607f565b6f7fc518d07ed2c0e4ee455dbc0ff0"
+  },
+  {
+    "path": "game/scripts/map_f_divine_match_adapter.gd.uid",
+    "bytes": 20,
+    "sha256": "97b7219ce6c8d080b4d6e2b27eae4c80cada956da56902b5e17eb0b3ce80f79d"
+  },
+  {
+    "path": "game/scripts/map_f_divine_notice.gd",
+    "bytes": 2892,
+    "sha256": "729cebbd59c6b102b339a463037c9cd93b115e32a9153e87531d3d89d1693b39"
+  },
+  {
+    "path": "game/scripts/map_f_divine_notice.gd.uid",
+    "bytes": 19,
+    "sha256": "d900c7ea78c2ba748b39337350938ec14f8f5a291fc6410e23814c3e302416ca"
+  },
+  {
+    "path": "game/scripts/map_f_divine_portraits.gd",
+    "bytes": 3515,
+    "sha256": "d7d69903c610ef41512a0ec5bb12565c058a9b10f61a7c9cde879aa94c95fa2b"
+  },
+  {
+    "path": "game/scripts/map_f_divine_portraits.gd.uid",
+    "bytes": 20,
+    "sha256": "5feba16f0b3a6bdf2a7366bb50e2035dd25a58638b54972169d4727fa8cfbbb0"
+  },
+  {
+    "path": "game/scripts/map_f_divine_presence.gd",
+    "bytes": 13868,
+    "sha256": "9f3201a407c299d2c4a5149cdbd52b18f0e60b9ee6c1a88219b392b1c4821254"
+  },
+  {
+    "path": "game/scripts/map_f_divine_presence.gd.uid",
+    "bytes": 20,
+    "sha256": "61dfd543bef106c15687cd38254c4aeeb73b3d55c16a44e1398900e797eb6693"
+  },
+  {
+    "path": "game/scripts/map_f_divine_property_effects.gd",
+    "bytes": 5071,
+    "sha256": "769c69a2ef76008f7eea30ec4161c405ee183f45d50250e1e78c344da98fa5c4"
+  },
+  {
+    "path": "game/scripts/map_f_divine_property_effects.gd.uid",
+    "bytes": 19,
+    "sha256": "dd75f87354af9be2aff3b83b360a2c26705301f2eaa3f8faab78d2cd67511910"
+  },
+  {
+    "path": "game/scripts/map_f_dualcity_production.gd",
+    "bytes": 4634,
+    "sha256": "21ab62787129d3151d079c27fedabb544e44995f3c09b22b82ffcbab924225be"
+  },
+  {
+    "path": "game/scripts/map_f_dualcity_production.gd.uid",
+    "bytes": 20,
+    "sha256": "fa803031cca032d266981fe8df5b8129b18287a4996229c41303856cbb967351"
+  },
+  {
+    "path": "game/scripts/map_f_east_continuous_gallery_connection.gd",
+    "bytes": 337,
+    "sha256": "d29d4d244ebd6b19f60c066391b1e318bde03458fae0f50652b084f2876ba943"
+  },
+  {
+    "path": "game/scripts/map_f_east_continuous_gallery_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "2cd48effb8544fa8336970e9497a2c3c400c4c4b322072d1442c9bdb335710be"
+  },
+  {
+    "path": "game/scripts/map_f_east_drilling_service_connection.gd",
+    "bytes": 1191,
+    "sha256": "065825330c321de97417f89fc7161ba866328beceb3e5a3c53195ada080aa58a"
+  },
+  {
+    "path": "game/scripts/map_f_east_drilling_service_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "ccbce65503a857e427f3c172f228e4291187655b193cd96968312e31a882d483"
+  },
+  {
+    "path": "game/scripts/map_f_east_mid_transfer_connection.gd",
+    "bytes": 325,
+    "sha256": "4d92b0089a9d418a8afb8a311fabd64a039a89b4d649863ac09dca04434d1005"
+  },
+  {
+    "path": "game/scripts/map_f_east_mid_transfer_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "3731c657d400e5758b2bce64f790b4bf418ff8121ea940cc523ab82b7e5a8309"
+  },
+  {
+    "path": "game/scripts/map_f_environment_dressing.gd",
+    "bytes": 4113,
+    "sha256": "8a7bfd170f46410029de4004817811bdb50c4bfbceb5a4422de21c667b18a647"
+  },
+  {
+    "path": "game/scripts/map_f_environment_dressing.gd.uid",
+    "bytes": 20,
+    "sha256": "9bd4a0b76c71887b91e32c5d10680b239aa13b3a11dbacaa5d703611e3ec2a0a"
+  },
+  {
+    "path": "game/scripts/map_f_estate_cards.gd",
+    "bytes": 17656,
+    "sha256": "4fdcce8d4302054d4d36246ebbbd8c1368d0460da4095818f4e87eb93c5bc2fb"
+  },
+  {
+    "path": "game/scripts/map_f_estate_cards.gd.uid",
+    "bytes": 20,
+    "sha256": "deae9ce93d3e716280cd79965dc4fe91252e49973e34b99997b57e98b349bf38"
+  },
+  {
+    "path": "game/scripts/map_f_estate_presentation.gd",
+    "bytes": 6538,
+    "sha256": "13579c77d6ce4b881a161373fc1425c6eafc28dd4bfcc23dfae28326cc156dbf"
+  },
+  {
+    "path": "game/scripts/map_f_estate_presentation.gd.uid",
+    "bytes": 19,
+    "sha256": "65cd5da0e86749447ca755a664e57bb30e0a9aa02ea04548a56b415fb9ecc496"
+  },
+  {
+    "path": "game/scripts/map_f_event_result.gd",
+    "bytes": 4490,
+    "sha256": "7389d1a81c9441b687e790ddd980922c3a11d0de7f8d17540e2ba880c9c070ca"
+  },
+  {
+    "path": "game/scripts/map_f_event_result.gd.uid",
+    "bytes": 20,
+    "sha256": "85419a1afa87915e4031a7f4bea64abc5fe9e7ae422029e1c4a241ccb4f854d7"
+  },
+  {
+    "path": "game/scripts/map_f_final_settlement.gd",
+    "bytes": 20513,
+    "sha256": "3a110f185f354557278fb15f5f052ccb248d8ef5dad73df6bc929b5efb692568"
+  },
+  {
+    "path": "game/scripts/map_f_final_settlement.gd.uid",
+    "bytes": 20,
+    "sha256": "bda2e7a2afdc8897fb831ddf1ed5f0169c5e1a93cc708455436de4ecdbc0c7b0"
+  },
+  {
+    "path": "game/scripts/map_f_first_match_rules.gd",
+    "bytes": 10468,
+    "sha256": "6c424773341e68880a8af3046105a52ac69c47ddc99537b88575f57c8f21ed70"
+  },
+  {
+    "path": "game/scripts/map_f_first_match_rules.gd.uid",
+    "bytes": 20,
+    "sha256": "0a378b3684959b94a6abb1d57773a839a28cd8382a58d2efee56cb1596f76193"
+  },
+  {
+    "path": "game/scripts/map_f_ground_distance.gd",
+    "bytes": 2071,
+    "sha256": "b23d46b1e3a28b416b0547d2c7ce576ef08ee2e7d5dae0051065b58a1d1e18fa"
+  },
+  {
+    "path": "game/scripts/map_f_ground_distance.gd.uid",
+    "bytes": 20,
+    "sha256": "d1e481729f83c4b34ff66a0987660a85b1fd26ef89e2acb038a6f71ec60c825f"
+  },
+  {
+    "path": "game/scripts/map_f_ground_guidance.gd",
+    "bytes": 2446,
+    "sha256": "7d9f442f5592031f77d8f3690d4565947764b48f41d4a598373f4931c2b85ab6"
+  },
+  {
+    "path": "game/scripts/map_f_ground_guidance.gd.uid",
+    "bytes": 20,
+    "sha256": "4c5706c7e12870133db8c840ebe9bf69e06f2b7ab2b9f599c10f3dd6b579784a"
+  },
+  {
+    "path": "game/scripts/map_f_ground_surface_r7.gd",
+    "bytes": 5685,
+    "sha256": "1bc498763a26805ff49008c1125eacb2d408b0a57fcd0dc2b5f188fc74a7b8c6"
+  },
+  {
+    "path": "game/scripts/map_f_ground_surface_r7.gd.uid",
+    "bytes": 20,
+    "sha256": "8152d0000840b213321e36b853038ff90a6bd5f74789df46709e3cf013c16c97"
+  },
+  {
+    "path": "game/scripts/map_f_guide_sheet.gd",
+    "bytes": 5646,
+    "sha256": "94ac498b57a29b7f042fba3c9b5383683449252de645d37324f38c217c88f1e6"
+  },
+  {
+    "path": "game/scripts/map_f_guide_sheet.gd.uid",
+    "bytes": 19,
+    "sha256": "88f5a1820346bca8c935aae417b3c095cc696b773fef54305179e48fb3b6bc81"
+  },
+  {
+    "path": "game/scripts/map_f_handbook.gd",
+    "bytes": 17251,
+    "sha256": "66d8125d985b2c7a2cf2401efe85c05eeeaa03f69f666dd9c469a20105def996"
+  },
+  {
+    "path": "game/scripts/map_f_handbook.gd.uid",
+    "bytes": 19,
+    "sha256": "893f01b716b06ee43da144012fbc5348e40a1b843a15efdc664f7d2bb5a9e20e"
+  },
+  {
+    "path": "game/scripts/map_f_handbook_content.gd",
+    "bytes": 5114,
+    "sha256": "2b8d09902c92d652d7b3dc7dbabe714ccc4e824c127b1848177da9acaf9bd900"
+  },
+  {
+    "path": "game/scripts/map_f_handbook_content.gd.uid",
+    "bytes": 20,
+    "sha256": "ba0fb12edb0c47a36e4a908456490b1d2f1ebbff50806af2a16eabf487843b39"
+  },
+  {
+    "path": "game/scripts/map_f_hotseat_gate.gd",
+    "bytes": 2104,
+    "sha256": "cd544dee3bb8d790f760aacfc2277193266360b6544875a4872de159e31b8a7a"
+  },
+  {
+    "path": "game/scripts/map_f_hotseat_gate.gd.uid",
+    "bytes": 20,
+    "sha256": "87d3ceec65d096137099038fc5068a80834777d4c9496ea743d378c00e125863"
+  },
+  {
+    "path": "game/scripts/map_f_industrial_quay.gd",
+    "bytes": 2829,
+    "sha256": "d3626cff861150e993bc18407de8ee56e6ac3e37a97aec97dc42777a3264caf2"
+  },
+  {
+    "path": "game/scripts/map_f_industrial_quay.gd.uid",
+    "bytes": 20,
+    "sha256": "b52aabc6be3b41fb8d0a4ed1426a9f03300bb9fd10c19fe29e6566053af4cdbb"
+  },
+  {
+    "path": "game/scripts/map_f_industrial_style_iu28.gd",
+    "bytes": 5823,
+    "sha256": "5b8a64124b737705819e52e4105c617aaec00d69296feb5917008638e651a002"
+  },
+  {
+    "path": "game/scripts/map_f_industrial_style_iu28.gd.uid",
+    "bytes": 20,
+    "sha256": "09a820f561990b0bf7cca8f66d07568983001b5515e9a5d3054b81b7eaf43d74"
+  },
+  {
+    "path": "game/scripts/map_f_input_router.gd",
+    "bytes": 4280,
+    "sha256": "5fc801a695a1081179bf2e1b8b8331229000401b13caffa973b3c271d9fe755a"
+  },
+  {
+    "path": "game/scripts/map_f_input_router.gd.uid",
+    "bytes": 20,
+    "sha256": "f51d4855848dd21436196cc17132eee7b12256f03a48c8925acfac30734cde73"
+  },
+  {
+    "path": "game/scripts/map_f_label_deoverlap.gd",
+    "bytes": 2514,
+    "sha256": "b824e2ecf0f61f1ed6eb111230132e81edf1ca6eae5f86f3a9201ad7a31aba6f"
+  },
+  {
+    "path": "game/scripts/map_f_label_deoverlap.gd.uid",
+    "bytes": 20,
+    "sha256": "0261c636044a05187d1c0799a97f84948f2ba82bf1eb16c591a77d51eaf12c64"
+  },
+  {
+    "path": "game/scripts/map_f_landing_pulse.gd",
+    "bytes": 2186,
+    "sha256": "58d09f0347f3ab28bc0446c4c39361c8dfa9b98f04d83be642015842aaabf3fa"
+  },
+  {
+    "path": "game/scripts/map_f_landing_pulse.gd.uid",
+    "bytes": 20,
+    "sha256": "07d1d1517036b88e3304174291dc531acbbff16e8dba6f48b46c8728f03cb2f8"
+  },
+  {
+    "path": "game/scripts/map_f_landmarks_lm26.gd",
+    "bytes": 2524,
+    "sha256": "0a7b3834bd530261fcfb801f4918aee7c69037d77c6e3ae12718c38fc80f2d00"
+  },
+  {
+    "path": "game/scripts/map_f_landmarks_lm26.gd.uid",
+    "bytes": 20,
+    "sha256": "48962b414efbd0707121fcab5cbdab3f9004ffff1f89634aa574b2a93709dce8"
+  },
+  {
+    "path": "game/scripts/map_f_large_building_effects.gd",
+    "bytes": 7691,
+    "sha256": "90e52159ce4e7711df5a46d19dcce2590c37c0a9981a108fa3f5cafc077e8001"
+  },
+  {
+    "path": "game/scripts/map_f_large_building_effects.gd.uid",
+    "bytes": 20,
+    "sha256": "2970e98ab11c6a4a0f22f35b5073156d5462bca673e300a805657edee67cee72"
+  },
+  {
+    "path": "game/scripts/map_f_large_property_resolution.gd",
+    "bytes": 5802,
+    "sha256": "09993108c260433054f85e2c7a2df600c5ab46c1af29eade0801882ea8af3f0b"
+  },
+  {
+    "path": "game/scripts/map_f_large_property_resolution.gd.uid",
+    "bytes": 20,
+    "sha256": "5fcb3142060b392b2269924c51640a20c825dfdadeaea61dc3915d5b81999f2c"
+  },
+  {
+    "path": "game/scripts/map_f_layout_version_contract.gd",
+    "bytes": 6962,
+    "sha256": "cded7e84a72796f29561782e3d0f586c26a87da173fc244e3520d5d3e8d2ceea"
+  },
+  {
+    "path": "game/scripts/map_f_layout_version_contract.gd.uid",
+    "bytes": 20,
+    "sha256": "3769fe091236421cc8cc67a7f6c1526ce5355c0d9662b61c7677ce7cf483cbd3"
+  },
+  {
+    "path": "game/scripts/map_f_local_ai.gd",
+    "bytes": 6432,
+    "sha256": "cf3c16ef3e2c73eceffc819026fc482624bac5143c5e9333767e3bd97c81b9c9"
+  },
+  {
+    "path": "game/scripts/map_f_local_ai.gd.uid",
+    "bytes": 20,
+    "sha256": "54b2c709619bfc21a5da976af2c89d0884848538f1b7e2a5b40fb9fd7bc2c163"
+  },
+  {
+    "path": "game/scripts/map_f_lot_render_batches.gd",
+    "bytes": 6158,
+    "sha256": "56f32add9555c8c7f553142edc3cafa8fe15ae70ac29efb4a9ffd22f82ece265"
+  },
+  {
+    "path": "game/scripts/map_f_lot_render_batches.gd.uid",
+    "bytes": 20,
+    "sha256": "ae3e149eaa5da27249e1a7570038faf2782c6f541ea6fbba54c4d79244fb140e"
+  },
+  {
+    "path": "game/scripts/map_f_magic_event_service.gd",
+    "bytes": 2907,
+    "sha256": "71b2559cdb3af300ba4453831b0e385e3c8a6ea46ef03d2961ea23aacf21d0d9"
+  },
+  {
+    "path": "game/scripts/map_f_magic_event_service.gd.uid",
+    "bytes": 20,
+    "sha256": "025f73d6f1c32b27aa554f6ea17518234469d13fbe54a2056c3aea66c62b41f8"
+  },
+  {
+    "path": "game/scripts/map_f_map_guide.gd",
+    "bytes": 19370,
+    "sha256": "de04855c54fbbc43d467f05db7d3df04e056cf4ca8c961583ea2dc4246addbcf"
+  },
+  {
+    "path": "game/scripts/map_f_map_guide.gd.uid",
+    "bytes": 20,
+    "sha256": "9ef73465a1468b03f2e64481555c9345cd6391bb93965035b5080d7e6bb4bc5a"
+  },
+  {
+    "path": "game/scripts/map_f_match_journal.gd",
+    "bytes": 6201,
+    "sha256": "1c6ff651c735ae4a263767dac8cf1fd20b6fab1c8cc3767c27a71be38f3ae971"
+  },
+  {
+    "path": "game/scripts/map_f_match_journal.gd.uid",
+    "bytes": 20,
+    "sha256": "d62e99df084d9c35fe1b20f023e3424cec7ad047834650a2f439f61572e7df1e"
+  },
+  {
+    "path": "game/scripts/map_f_match_state.gd",
+    "bytes": 122402,
+    "sha256": "41c18bd1fd8d4ad551366858f2e3743f56881fa1fe8abd50e1f1f7def9b1b0ca"
+  },
+  {
+    "path": "game/scripts/map_f_match_state.gd.uid",
+    "bytes": 19,
+    "sha256": "6990e0355951dbb240454c90db03b2891f032cbe860d8f3a8c8d203fc48e5d96"
+  },
+  {
+    "path": "game/scripts/map_f_mental_state.gd",
+    "bytes": 6963,
+    "sha256": "e68d96d0b5b9ff55b1321c039b5abb75ec0966a9bebeaa934eec1dc896da5ee0"
+  },
+  {
+    "path": "game/scripts/map_f_mental_state.gd.uid",
+    "bytes": 19,
+    "sha256": "706b22634dc3f121fd01dde39953cd821b139ef718533bb9d224cbb28bca4926"
+  },
+  {
+    "path": "game/scripts/map_f_menu_focus.gd",
+    "bytes": 2067,
+    "sha256": "a2388afe9c35728ef72551b25de8c82fe470a52579b75087c89094006422574a"
+  },
+  {
+    "path": "game/scripts/map_f_menu_focus.gd.uid",
+    "bytes": 20,
+    "sha256": "cad524485e9186656e156d462fe80eeecbf9441641ab01e4deda05d8827902d3"
+  },
+  {
+    "path": "game/scripts/map_f_movement_debug.gd",
+    "bytes": 6787,
+    "sha256": "c6e6a03e3737f6c2eff0fd42782fc38616abe6fa3eae2cb9643ff00957196861"
+  },
+  {
+    "path": "game/scripts/map_f_movement_debug.gd.uid",
+    "bytes": 20,
+    "sha256": "a98e24d0df44f82be617a4b803f47640f5f1977a1dedd928f6e5840836fdccbb"
+  },
+  {
+    "path": "game/scripts/map_f_movement_transaction.gd",
+    "bytes": 9437,
+    "sha256": "538dd1dafa291a5ad3adcc8215b6020526974a819d05c61fa2742860fe3d8ae9"
+  },
+  {
+    "path": "game/scripts/map_f_movement_transaction.gd.uid",
+    "bytes": 20,
+    "sha256": "024ee38d99144bca9bb02d80614b0dc819ca587c2710df1615ec4aba0fe54209"
+  },
+  {
+    "path": "game/scripts/map_f_native_primitive_batches_r8.gd",
+    "bytes": 14467,
+    "sha256": "614e3cb6d0c3297c79f78711b00695f82e4cdb50e175ce4e97f0f1ac779972c9"
+  },
+  {
+    "path": "game/scripts/map_f_native_primitive_batches_r8.gd.uid",
+    "bytes": 20,
+    "sha256": "2743e201823b0d02276e2b9e4ddab67a653859a86730d51a547a705a06bcb85a"
+  },
+  {
+    "path": "game/scripts/map_f_nature_library.gd",
+    "bytes": 4270,
+    "sha256": "f2efe019c64fe8ebe738d2006e110ca87525a63aefb2b60277ec61c2b19a50b6"
+  },
+  {
+    "path": "game/scripts/map_f_nature_library.gd.uid",
+    "bytes": 20,
+    "sha256": "cd2df8e1fd1e27289a466d43f673dc1aeb430b012bffd4703639550433f6d992"
+  },
+  {
+    "path": "game/scripts/map_f_ne_headland.gd",
+    "bytes": 2598,
+    "sha256": "702ca60a3eb43cf6f70bef0660ab1ee594bd441edeecc1148f69a6970955af52"
+  },
+  {
+    "path": "game/scripts/map_f_ne_headland.gd.uid",
+    "bytes": 20,
+    "sha256": "c07400ef965b4cb9bae65d685080826108088b071f709273e047255576cdb2e8"
+  },
+  {
+    "path": "game/scripts/map_f_ne_quay_pad.gd",
+    "bytes": 2109,
+    "sha256": "8a9b5daabf0123bbe0b0e7006001a4292d742981363b613dbf5b8a8d2df077d9"
+  },
+  {
+    "path": "game/scripts/map_f_ne_quay_pad.gd.uid",
+    "bytes": 19,
+    "sha256": "1213ee7e776d1a56fb17855cd2ee5865e5a8517c06b1d7fcfd881a2077de2c74"
+  },
+  {
+    "path": "game/scripts/map_f_ne_transfer_connection.gd",
+    "bytes": 956,
+    "sha256": "51499f81fc5196fe3218c28597e161be0a313946f8d12c4734fbaf3e37bddecc"
+  },
+  {
+    "path": "game/scripts/map_f_ne_transfer_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "c208d2bc611977b2d7894a7ab050d823573c7f7a5bc2dfd9a13b907cd83394eb"
+  },
+  {
+    "path": "game/scripts/map_f_neutral_property_registry.gd",
+    "bytes": 3755,
+    "sha256": "7e0d3ede4d2df473b67b0ded9cd028024c170087b13273fac7a5bf322bfb1fe3"
+  },
+  {
+    "path": "game/scripts/map_f_neutral_property_registry.gd.uid",
+    "bytes": 20,
+    "sha256": "9bcdb92a02e7967d1be1c7aaeb195dacf485a542e91bfc0264adabebd4fa3f79"
+  },
+  {
+    "path": "game/scripts/map_f_north_garden_connection.gd",
+    "bytes": 507,
+    "sha256": "a5fdce5d1ae2fd69ed597b0d60a2de9f1ef3bef12b09c7eda3737fd2036e58ec"
+  },
+  {
+    "path": "game/scripts/map_f_north_garden_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "07321b0cdde3a0a01da18424b5677625c572c2df02fe183f057b88cf4af526b0"
+  },
+  {
+    "path": "game/scripts/map_f_north_garden_planting_connection.gd",
+    "bytes": 328,
+    "sha256": "3f1b1117a5e3002ab7bb2e4b711faba96057aba2d5041a0c5770d654b9d461f2"
+  },
+  {
+    "path": "game/scripts/map_f_north_garden_planting_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "ac967dd78283f0d1be5a858a95520e39ffc51763b3edeafe61c7747a2953551c"
+  },
+  {
+    "path": "game/scripts/map_f_north_gate_connection.gd",
+    "bytes": 508,
+    "sha256": "f77fe2089ac16624b568586a5a82a234a3023b2919db7d7ce01de47db7904b85"
+  },
+  {
+    "path": "game/scripts/map_f_north_gate_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "624a4a777c3a29c7d938b0d61e02df13239142e28819a04865ad90e4aa2399ea"
+  },
+  {
+    "path": "game/scripts/map_f_north_pond_connection.gd",
+    "bytes": 504,
+    "sha256": "c7f2ff336d2554eeb374fd120f01968a6af2b119b4870443e5ca6db7154feaf8"
+  },
+  {
+    "path": "game/scripts/map_f_north_pond_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "8b4aa9582f803896388c7b5e28d727171a44d654ba7ae2174f5e425b2d6cf787"
+  },
+  {
+    "path": "game/scripts/map_f_north_quarry_transfer_connection.gd",
+    "bytes": 669,
+    "sha256": "727e04716ab36ddf76b47289d591b94d0a6193ae228748bb829d8943f87e8b1e"
+  },
+  {
+    "path": "game/scripts/map_f_north_quarry_transfer_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "fd020c7495c70b60d628827c4f2f9da56d03dcab658d2a35239ac0f849099583"
+  },
+  {
+    "path": "game/scripts/map_f_north_quarry_west_connection.gd",
+    "bytes": 339,
+    "sha256": "6ae8701ee9abde00ce87e92466a2207372da13616d3c350fc61f94a80ff5aad6"
+  },
+  {
+    "path": "game/scripts/map_f_north_quarry_west_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "407370e01e208fe8265d686ef4430f7c1c238eb56161ef6fa21db1315782c194"
+  },
+  {
+    "path": "game/scripts/map_f_north_sunken_workshop_connection.gd",
+    "bytes": 1662,
+    "sha256": "f56ac21501ff6477687311aaf48dbc277e473247f2e347347530958c32bdda4f"
+  },
+  {
+    "path": "game/scripts/map_f_north_sunken_workshop_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "d9b13c0c4c27838152f764dcd969f3763fb6cd7e9ed9a8e61b50f56b7e4f4d98"
+  },
+  {
+    "path": "game/scripts/map_f_north_transfer_gallery_connection.gd",
+    "bytes": 341,
+    "sha256": "8888ec01f1a1fd6559bbffd06108340d31c3a28bc3421d28397cfc0fa70ccb81"
+  },
+  {
+    "path": "game/scripts/map_f_north_transfer_gallery_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "8dc4ad42f21e97a4b6feaad232d4f66e623eeb8ed635e620579d005ec6ce1760"
+  },
+  {
+    "path": "game/scripts/map_f_north_white_hall_connection.gd",
+    "bytes": 316,
+    "sha256": "023263df541d417100f836d220275ba28afc33f3ad612cf790cdd71dfa060191"
+  },
+  {
+    "path": "game/scripts/map_f_north_white_hall_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "f796a2523a816e48aec34df489730c9c19646073da8e40f27b1056bc9a682313"
+  },
+  {
+    "path": "game/scripts/map_f_northern_quarry.gd",
+    "bytes": 2805,
+    "sha256": "e6061630dadb02ef4fcdb2046a96893e7b4f0d6828c440b89a5ebc3c540d10ed"
+  },
+  {
+    "path": "game/scripts/map_f_northern_quarry.gd.uid",
+    "bytes": 20,
+    "sha256": "bbfaafda2d86ef8e4a79653f22111978e88f41a51652a3c1d94c00fe43a3ad7b"
+  },
+  {
+    "path": "game/scripts/map_f_northern_waterfront.gd",
+    "bytes": 7165,
+    "sha256": "683389a59ec4c5fbb8c9d93c8305e8f41ee937b5665973fa52c00abd731b57cf"
+  },
+  {
+    "path": "game/scripts/map_f_northern_waterfront.gd.uid",
+    "bytes": 20,
+    "sha256": "4e58eebe7f0051ae1dc875ee4f4bf91ed0d8c7c2d2f13c95b7247f126f42a95f"
+  },
+  {
+    "path": "game/scripts/map_f_nw_quay_connection.gd",
+    "bytes": 1193,
+    "sha256": "c40a1b44810a4b859c86a22506a892c0459d63ad95c1c8c83c320efd2bcc99e2"
+  },
+  {
+    "path": "game/scripts/map_f_nw_quay_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "6d1c7674b32d732a6146f080eedc6516e696a4ec9719cacd3b18e39269da410c"
+  },
+  {
+    "path": "game/scripts/map_f_nw_stone_pumphouse_connection.gd",
+    "bytes": 318,
+    "sha256": "535db2c11e2f231569c84fb3ac55b48c5dd70115451be310bb2eb2abf973f574"
+  },
+  {
+    "path": "game/scripts/map_f_nw_stone_pumphouse_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "dea32a1da2602c6fdaa1547010ffd3b7f1d472f1c974de1587af99a3a92daaf6"
+  },
+  {
+    "path": "game/scripts/map_f_original_environment.gd",
+    "bytes": 4031,
+    "sha256": "d71f149fd3d702be5bbf66dee924c6afd14f629b6a886c7120f1892425ad4f98"
+  },
+  {
+    "path": "game/scripts/map_f_original_environment.gd.uid",
+    "bytes": 20,
+    "sha256": "bfb26aae19af9603b69f6ac4b446eba80362e8b70d9ae985809245eb342dbf81"
+  },
+  {
+    "path": "game/scripts/map_f_original_lot_frames.gd",
+    "bytes": 6765,
+    "sha256": "2d8867119c2056deec3ec9eb083f44f0cca4abcee4c4b832035509d51f515c3c"
+  },
+  {
+    "path": "game/scripts/map_f_original_lot_frames.gd.uid",
+    "bytes": 19,
+    "sha256": "eb7abe7cc637372fc0f799658624959468639abde096d671c59e0fb5eb400047"
+  },
+  {
+    "path": "game/scripts/map_f_original_runtime_roads.gd",
+    "bytes": 6576,
+    "sha256": "925a32e1065feda0973c4dff989f4fc1909a6297cf8a1b22629e6f5574bae75c"
+  },
+  {
+    "path": "game/scripts/map_f_original_runtime_roads.gd.uid",
+    "bytes": 20,
+    "sha256": "89614f1c74ef9f48a7b7c19ef570db25939da2817d7312940d0ff97b33e2356f"
+  },
+  {
+    "path": "game/scripts/map_f_pause_menu.gd",
+    "bytes": 7425,
+    "sha256": "198cfc343b596e840feed8554b48812dfedd6af324e80f4e92797000269d8c70"
+  },
+  {
+    "path": "game/scripts/map_f_pause_menu.gd.uid",
+    "bytes": 19,
+    "sha256": "8578a7ff4d0cc370817e196e766a1c540c1d71af9d8104018b62dca16000c660"
+  },
+  {
+    "path": "game/scripts/map_f_pawn_spacing.gd",
+    "bytes": 3487,
+    "sha256": "ad14d9e02c050634d107885994e6a32cc445db8095b466ad16dfc6270f0974ff"
+  },
+  {
+    "path": "game/scripts/map_f_pawn_spacing.gd.uid",
+    "bytes": 19,
+    "sha256": "6d55fc5536793f3eeed26e075caa025761c35b1a4a8a92ea3ec17c61c8dddc97"
+  },
+  {
+    "path": "game/scripts/map_f_perimeter_greenway.gd",
+    "bytes": 3541,
+    "sha256": "a368097a07604f3513beb1180e4bdd37c213303caef80c9b3fc6ce30b1bd237e"
+  },
+  {
+    "path": "game/scripts/map_f_perimeter_greenway.gd.uid",
+    "bytes": 19,
+    "sha256": "764fe637d5c6f9cce8d341863d47735bef43c82932680e480d6563ce11be9168"
+  },
+  {
+    "path": "game/scripts/map_f_playable.gd",
+    "bytes": 253380,
+    "sha256": "0ca06dcb5115bd16bee3fe87ca96f5d8f042000ac1695b6732e9d5d967b89601"
+  },
+  {
+    "path": "game/scripts/map_f_playable.gd.uid",
+    "bytes": 20,
+    "sha256": "7e1b1695bf8d0221e317cecc8578c7f40cd0f249d21748372b43cbec373a978f"
+  },
+  {
+    "path": "game/scripts/map_f_procedural_material_cache.gd",
+    "bytes": 476,
+    "sha256": "21569805d8b4f3a394ce5f9cc28413aac7e79ec4875f3411035426fa139aa6ad"
+  },
+  {
+    "path": "game/scripts/map_f_procedural_material_cache.gd.uid",
+    "bytes": 20,
+    "sha256": "688f30f798b39d30b36a62fa82d8b58bdcd464f0b04b89c2979e7c11a84cf9eb"
+  },
+  {
+    "path": "game/scripts/map_f_property_markers.gd",
+    "bytes": 14379,
+    "sha256": "3defb84075519e7339d6e60ba1b5362300ba39b607a789a4ac9e2564ea293ca2"
+  },
+  {
+    "path": "game/scripts/map_f_property_markers.gd.uid",
+    "bytes": 19,
+    "sha256": "ceb17545f31cba2763dc131b27dae524e13d075d4c162dabee9bc26c58846182"
+  },
+  {
+    "path": "game/scripts/map_f_property_resolution.gd",
+    "bytes": 5401,
+    "sha256": "19a5c036e02866e74f94b3a13d1ea8647ee47beed3ff72b7beffbc73df63ae68"
+  },
+  {
+    "path": "game/scripts/map_f_property_resolution.gd.uid",
+    "bytes": 20,
+    "sha256": "a241487da4951adbc1805a40bda6bfbc6b3de979cdc42479be5efdc0649e6918"
+  },
+  {
+    "path": "game/scripts/map_f_protocol_button.gd",
+    "bytes": 9230,
+    "sha256": "9f6542acae3d86b02d54f8550664f1d6c13c3ec72766d5d5ce91fa010651a19a"
+  },
+  {
+    "path": "game/scripts/map_f_protocol_button.gd.uid",
+    "bytes": 20,
+    "sha256": "8206a23466176de7ea820454530cf7ab22632c588a14c35346e2807f878e535a"
+  },
+  {
+    "path": "game/scripts/map_f_public_player_book.gd",
+    "bytes": 1352,
+    "sha256": "75eaf7117ebe757b0bb1335f3f122316c48bc1477bd2289016228d51e93352f8"
+  },
+  {
+    "path": "game/scripts/map_f_public_player_book.gd.uid",
+    "bytes": 20,
+    "sha256": "342a5a35ecded0271fd266f1df328f355ee23ba367bfd9bf14a1bd575c82c489"
+  },
+  {
+    "path": "game/scripts/map_f_quarry_gallery.gd",
+    "bytes": 2398,
+    "sha256": "21d8275f9fd9fb45af1bb5d928ca2aa33bbdc27850844de9cab4f81f4fa17d29"
+  },
+  {
+    "path": "game/scripts/map_f_quarry_gallery.gd.uid",
+    "bytes": 20,
+    "sha256": "ed32da2439209071349fae28cf91f23c2ac05905fdabc08f0800593e0ab80c86"
+  },
+  {
+    "path": "game/scripts/map_f_quarry_service_connection.gd",
+    "bytes": 471,
+    "sha256": "60e86d7db1306975490d4238a48303f8870c1e6127f0b54cf2ddedd84e149fe4"
+  },
+  {
+    "path": "game/scripts/map_f_quarry_service_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "d1389f83054c64b2c9754f31bc337edf3d364c75e19a0e017693b9f7cabde196"
+  },
+  {
+    "path": "game/scripts/map_f_rent_bankruptcy_transaction.gd",
+    "bytes": 8972,
+    "sha256": "48ae617a7c88d303f43f54b31bec95049e09c597636595cc69cf0f3e791d31b0"
+  },
+  {
+    "path": "game/scripts/map_f_rent_bankruptcy_transaction.gd.uid",
+    "bytes": 20,
+    "sha256": "793a911070c5ba17c99804817edf2f3d1d4d52a3fe61d29a23c6c9c97514888e"
+  },
+  {
+    "path": "game/scripts/map_f_rent_result.gd",
+    "bytes": 5900,
+    "sha256": "b88d2a14bf770d8d799f40d8abeff15ad884cae54c410e7d4d6f8a4b887b577f"
+  },
+  {
+    "path": "game/scripts/map_f_rent_result.gd.uid",
+    "bytes": 20,
+    "sha256": "63ab159f7721bdcfbf41c34acce1c47053df29fabfb5ca47be12531490602445"
+  },
+  {
+    "path": "game/scripts/map_f_result_decor.gd",
+    "bytes": 1514,
+    "sha256": "3c913a39ea35f23dc1fc318b56e80b9960f1438c227912407ff988c9d462d464"
+  },
+  {
+    "path": "game/scripts/map_f_result_decor.gd.uid",
+    "bytes": 20,
+    "sha256": "b6f56411d8353b88d6165efbf214eaf3bd03ad78a449acc994a9c1227abe6e99"
+  },
+  {
+    "path": "game/scripts/map_f_road_batches.gd",
+    "bytes": 2293,
+    "sha256": "97565d7a65c45ee767dca56732082fb5d9d9128378609942add979a470ad1060"
+  },
+  {
+    "path": "game/scripts/map_f_road_batches.gd.uid",
+    "bytes": 20,
+    "sha256": "c581657a3749660c8a037f369e1e21e23977adfc355cf60223a2f4cfaab6774a"
+  },
+  {
+    "path": "game/scripts/map_f_runtime_character_lod.gd",
+    "bytes": 8412,
+    "sha256": "e24f9cdc2f69504cae5e7399cf358ba0020970285bece145971817bca65618d4"
+  },
+  {
+    "path": "game/scripts/map_f_runtime_character_lod.gd.uid",
+    "bytes": 20,
+    "sha256": "0fa6ee99db3233b75df5f509028bc15fe665c33896dd2aeaa644df65a8a9e47b"
+  },
+  {
+    "path": "game/scripts/map_f_runtime_graph.gd",
+    "bytes": 27659,
+    "sha256": "f25db18f217cf02a91029329c16b0c22c71231d388cdbe55faf573feeaf2879a"
+  },
+  {
+    "path": "game/scripts/map_f_runtime_graph.gd.uid",
+    "bytes": 20,
+    "sha256": "43aa016deef7390d7797f7d3b7791cea09b5de13b6a2f97dd180232a1e38bd81"
+  },
+  {
+    "path": "game/scripts/map_f_save_store.gd",
+    "bytes": 2284,
+    "sha256": "76f4f15f458064a4cb8408761262fff29852c6457337eb7ca179392baa58f4d6"
+  },
+  {
+    "path": "game/scripts/map_f_save_store.gd.uid",
+    "bytes": 20,
+    "sha256": "17551b8eaf89797081fe6b2eb07c221afb202d8c2bd6695f58d0fda42b993670"
+  },
+  {
+    "path": "game/scripts/map_f_save_summary.gd",
+    "bytes": 3251,
+    "sha256": "e1b991ac6aa7bfde9dd6435e3f996a9013b2c93d3de358512f3a7e4a3c5d2caf"
+  },
+  {
+    "path": "game/scripts/map_f_save_summary.gd.uid",
+    "bytes": 20,
+    "sha256": "57c06e8ec88e02b0bf13a7e98afdaf00731d06752b0a60c85e43482460f01773"
+  },
+  {
+    "path": "game/scripts/map_f_scenery_material_clock.gd",
+    "bytes": 391,
+    "sha256": "910956e8ba3b77bca9f9c79a40584e761dfb4d03ef6e59ed2701514d9bde3f58"
+  },
+  {
+    "path": "game/scripts/map_f_scenery_material_clock.gd.uid",
+    "bytes": 19,
+    "sha256": "08ffff64cbacc2f6e5f028a77ea4e4af98b7276493bfaef4a4c94af0094e6795"
+  },
+  {
+    "path": "game/scripts/map_f_scenery_runtime_boundary.gd",
+    "bytes": 1024,
+    "sha256": "1a4c8f821d9b680ebc3b36f5e8137b3f2210cabfed24023d7f6bb90d45ca2b23"
+  },
+  {
+    "path": "game/scripts/map_f_scenery_runtime_boundary.gd.uid",
+    "bytes": 20,
+    "sha256": "dab33f068c15a06f4168640cd8d92f2d7246a8a43b70743d2aad3e8a262e1136"
+  },
+  {
+    "path": "game/scripts/map_f_service_panel.gd",
+    "bytes": 43865,
+    "sha256": "cb744a7c3285848af8e2fad8b1a9d195ebec3f506fdcdecdfac043481b87bdd0"
+  },
+  {
+    "path": "game/scripts/map_f_service_panel.gd.uid",
+    "bytes": 20,
+    "sha256": "b8fdd225c7f1fb34418feb50ff2c146e2a1d1e87e34cf3465bc8e32fa2357971"
+  },
+  {
+    "path": "game/scripts/map_f_service_result.gd",
+    "bytes": 4091,
+    "sha256": "d02c3a1057e02d93f5750b9e473866a2b11cfb071de42040466844e1baf61baf"
+  },
+  {
+    "path": "game/scripts/map_f_service_result.gd.uid",
+    "bytes": 19,
+    "sha256": "873233735f7f47754886cce425e66356a05404a1e87fcbed8e5f7104db3ffc66"
+  },
+  {
+    "path": "game/scripts/map_f_session_dialog.gd",
+    "bytes": 6127,
+    "sha256": "6d600a1d382467fd836d3ad78722af32399418e7615e2e20427c126824f84df2"
+  },
+  {
+    "path": "game/scripts/map_f_session_dialog.gd.uid",
+    "bytes": 19,
+    "sha256": "747fc222241b3cc3602e1c80cf8a4fb77e73d3074e7e7c5cd7139286d18b3df4"
+  },
+  {
+    "path": "game/scripts/map_f_settlement_award.gd",
+    "bytes": 1937,
+    "sha256": "9a30d2de9af7ac5a2002d9ffec0f1f76eed4270df32977660dc35a2e1886e993"
+  },
+  {
+    "path": "game/scripts/map_f_settlement_award.gd.uid",
+    "bytes": 19,
+    "sha256": "f783d5b2c1e4b4174f50978ebcfc630c3bfb1118ab67cb7dd59aedcd7e4f02aa"
+  },
+  {
+    "path": "game/scripts/map_f_south_continuous_floodwall_connection.gd",
+    "bytes": 325,
+    "sha256": "a82f7f6f6c011183413ae5035cb18b03b95bc84418f3e7f7ff2a572c0c5f0c95"
+  },
+  {
+    "path": "game/scripts/map_f_south_continuous_floodwall_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "79a8a7fa66f8dbd42445a909a7b8d74edb08a5ad5b7c01ee9cb0eec743eeca06"
+  },
+  {
+    "path": "game/scripts/map_f_south_equipment_pier_connection.gd",
+    "bytes": 315,
+    "sha256": "9743adf8195d63761166aa8146f67d3bbae85757b63fb73dd913ffd0b64d19d7"
+  },
+  {
+    "path": "game/scripts/map_f_south_equipment_pier_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "020c8ef547e90d262f4b19e5681d69e1be3973fb30e391b5c05f6a256983753c"
+  },
+  {
+    "path": "game/scripts/map_f_south_tree_islet_connection.gd",
+    "bytes": 309,
+    "sha256": "5ad7ed12fb75435e6a7de67941b123886168dc8900e367db04b9df3d2f91c357"
+  },
+  {
+    "path": "game/scripts/map_f_south_tree_islet_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "8781b6d745c0192d009b89ca6a5c394f55167e45d1fd9ba7b0fd7f25013dbfac"
+  },
+  {
+    "path": "game/scripts/map_f_south_valve_sluice_connection.gd",
+    "bytes": 328,
+    "sha256": "53a62b4be98b8dc62560792c6cc63ebce55700d0818dc28f84e238b78fec17d8"
+  },
+  {
+    "path": "game/scripts/map_f_south_valve_sluice_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "376839fced61f1b4b703d3f661f4bf06a4873f07661a22543e17c20f83e9575f"
+  },
+  {
+    "path": "game/scripts/map_f_south_waterside_dressing_connection.gd",
+    "bytes": 1511,
+    "sha256": "9c781bc679370f8d4548a39096dfbe3f44f9ef76ca32faccae1fa78cd04ab441"
+  },
+  {
+    "path": "game/scripts/map_f_south_waterside_dressing_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "c5be68ab39fca796a8d8cf874c7ed9e9176cb5e1da9aab5510c3ab17bf45419d"
+  },
+  {
+    "path": "game/scripts/map_f_south_west_wall_return_connection.gd",
+    "bytes": 318,
+    "sha256": "cea3e86a4e16c0c34b7e3e0c16b9e0dd2e063f8021dd9171dadd0097c83cd812"
+  },
+  {
+    "path": "game/scripts/map_f_south_west_wall_return_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "3d4549d874aa1d5b3e27ac04482b09ffde2f0b7e29c22c617b2704168f9a5c15"
+  },
+  {
+    "path": "game/scripts/map_f_south_wood_dock_connection.gd",
+    "bytes": 303,
+    "sha256": "96a60c2e6fb8cafb87d40a78b30452c105e2c5afb03e3d3599aa9df8b01133e0"
+  },
+  {
+    "path": "game/scripts/map_f_south_wood_dock_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "aaf972683c03fc876893755235ce3e257c1ec0c1a8ca22ae6c8cd8d435f39af9"
+  },
+  {
+    "path": "game/scripts/map_f_southeast_rockshore.gd",
+    "bytes": 5198,
+    "sha256": "47f5a643b59bc67284c29eab93c61ab1d0b31c2068268c6d4f29bf187c13c0b9"
+  },
+  {
+    "path": "game/scripts/map_f_southeast_rockshore.gd.uid",
+    "bytes": 19,
+    "sha256": "cf413cdab7b734799505b722f7d42203e70d9a8a40a2da23ceda8a2e4fb8387f"
+  },
+  {
+    "path": "game/scripts/map_f_southern_waterworks.gd",
+    "bytes": 1603,
+    "sha256": "d4923a565b80c766cbd5fde6a0eab3bcea363049f6e7b87d73abc57aa6864b3e"
+  },
+  {
+    "path": "game/scripts/map_f_southern_waterworks.gd.uid",
+    "bytes": 18,
+    "sha256": "ad3be9f638664cf183e58721dbc988efcf60f41dab480efe6db1e3d9a9298bc8"
+  },
+  {
+    "path": "game/scripts/map_f_static_mesh_merge_r8.gd",
+    "bytes": 26575,
+    "sha256": "b4c74b50f3b52b17539d8483a680dbdc9fdf590ab2f2f5745b86f3d2183c123e"
+  },
+  {
+    "path": "game/scripts/map_f_static_mesh_merge_r8.gd.uid",
+    "bytes": 20,
+    "sha256": "838a0bb1b3573d345aac720b1a5e8b79e8e9ddd7d7a6c03052c10c7f505c90a2"
+  },
+  {
+    "path": "game/scripts/map_f_static_primitive_cache_r8.gd",
+    "bytes": 2676,
+    "sha256": "5992f40a9fbda39dc342c5406e1693ae3382aae6cc5ec712289805b398e19cb5"
+  },
+  {
+    "path": "game/scripts/map_f_static_primitive_cache_r8.gd.uid",
+    "bytes": 20,
+    "sha256": "5a93716f30dcf6be86a76ec27923ae488981536a631046360936341ae9574b37"
+  },
+  {
+    "path": "game/scripts/map_f_static_scenery_batches.gd",
+    "bytes": 4197,
+    "sha256": "d3f994228c9a5ee1ea2e135180861ed80580a473d1daf8f76bf6cb67a37211d7"
+  },
+  {
+    "path": "game/scripts/map_f_static_scenery_batches.gd.uid",
+    "bytes": 20,
+    "sha256": "32d7dab5de7a028edacd9308c19ccf1acda12fc8175154058e9b9816c79a496e"
+  },
+  {
+    "path": "game/scripts/map_f_street_borders.gd",
+    "bytes": 5539,
+    "sha256": "481f333e07d0d051d99bd6ca6ee9b25e8440a8935769382bdd4c6c4b58718d82"
+  },
+  {
+    "path": "game/scripts/map_f_street_borders.gd.uid",
+    "bytes": 20,
+    "sha256": "2615e41b464008fa10b5fd8d252bad6be5502c9bbb29c832e848c84c571bdc0a"
+  },
+  {
+    "path": "game/scripts/map_f_street_gardens.gd",
+    "bytes": 5390,
+    "sha256": "8f5f97d7f6548c1551b2398b0f6c34def2364a7bc4394e2c1d883edb2a70f7d2"
+  },
+  {
+    "path": "game/scripts/map_f_street_gardens.gd.uid",
+    "bytes": 20,
+    "sha256": "430b78d7322b69e7135ffa99b474ed891b2e8340ad161d951a1978f768c37cb8"
+  },
+  {
+    "path": "game/scripts/map_f_street_scenes.gd",
+    "bytes": 5040,
+    "sha256": "ffa0d8ae8262b6823a60dba9fab930a7a5ab5af72629000297983139d709a11b"
+  },
+  {
+    "path": "game/scripts/map_f_street_scenes.gd.uid",
+    "bytes": 20,
+    "sha256": "0ad0ac1ddeffc440f13bf8ffdb434641dc12cdfa8184b1adc5236cfb90498b77"
+  },
+  {
+    "path": "game/scripts/map_f_supply_presentation.gd",
+    "bytes": 2423,
+    "sha256": "3b9b1915900b10dc288b808dae2147dcece2ec106ee0ea3b923acf3bfb117b10"
+  },
+  {
+    "path": "game/scripts/map_f_supply_presentation.gd.uid",
+    "bytes": 20,
+    "sha256": "97ccf43ab44eeeb0054d2d0bbfabc536b3b7603bf62d84bde5b164c6cdf4d0bc"
+  },
+  {
+    "path": "game/scripts/map_f_sw_hex_pavilion_connection.gd",
+    "bytes": 328,
+    "sha256": "00adfcac56ec29d9e767dd5b5be53842b4c96f3dd2ad15d1044712162ee80c2d"
+  },
+  {
+    "path": "game/scripts/map_f_sw_hex_pavilion_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "517495d248f11ae622314a0e83dbe0a3d5328ff25a1fc343f45dc5a6cbe5f4ad"
+  },
+  {
+    "path": "game/scripts/map_f_sw_pavilion_garden_connection.gd",
+    "bytes": 300,
+    "sha256": "09feaf7589fafb1a585d40c2cdb0a1d128ce50a5b26f89d9e755a6a585316ecc"
+  },
+  {
+    "path": "game/scripts/map_f_sw_pavilion_garden_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "2eb26a939580cc214d92ee188fb80d5187a378f49f9db2b3f6b4fa94ddf3d562"
+  },
+  {
+    "path": "game/scripts/map_f_sw_quay_connection.gd",
+    "bytes": 555,
+    "sha256": "ea80609d98dc5ac40ebddb3bdfe7f6bf4a01b7316d0d592d1fdf81ca47c215b6"
+  },
+  {
+    "path": "game/scripts/map_f_sw_quay_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "2cff5ba18228b8c2284c436ce53576c41e8df02df5a967ff1083825795c7eefe"
+  },
+  {
+    "path": "game/scripts/map_f_sw_water_stairs_connection.gd",
+    "bytes": 290,
+    "sha256": "cfcbc5249260a7715f18ef6434e66e9f6645947ba041a96b67d4fb9912103ed5"
+  },
+  {
+    "path": "game/scripts/map_f_sw_water_stairs_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "5d77d2d8f4f15664ef8d478d9949e98a8a60b24383cd271c4174e4dbbad28482"
+  },
+  {
+    "path": "game/scripts/map_f_team_rules.gd",
+    "bytes": 2480,
+    "sha256": "03c60e5f64bf27b7c9128b456e925b19bc9bf1df6847bb5243ff24e8aa64a187"
+  },
+  {
+    "path": "game/scripts/map_f_team_rules.gd.uid",
+    "bytes": 20,
+    "sha256": "2e956a994016fff79319eb6bdcdc30658a6bb24c7438e9f5dffab0b7a3202367"
+  },
+  {
+    "path": "game/scripts/map_f_turn_banner.gd",
+    "bytes": 5686,
+    "sha256": "47a40da0335a010a168b5fc555921a69e80c0ac9292f75d61a9720440d029650"
+  },
+  {
+    "path": "game/scripts/map_f_turn_banner.gd.uid",
+    "bytes": 20,
+    "sha256": "ce20e1d219dc5dfdcef0e6a503967c924e6742443d4c61a537f931e6e1532d48"
+  },
+  {
+    "path": "game/scripts/map_f_turn_income_result.gd",
+    "bytes": 2870,
+    "sha256": "0cbeea5c92b35a26fc5f12e4c0b5e56eca591d256eb56bc204875ae9ed114437"
+  },
+  {
+    "path": "game/scripts/map_f_turn_income_result.gd.uid",
+    "bytes": 20,
+    "sha256": "a35ac4a082e185791d477118ba9b7989e817addf46236484a5f3dff0abcbe135"
+  },
+  {
+    "path": "game/scripts/map_f_tutorial_progress.gd",
+    "bytes": 1791,
+    "sha256": "d70b501b21e1c07a7605e8e85f4ceca73f9776c9587e2ab10fcb9cf681115c8c"
+  },
+  {
+    "path": "game/scripts/map_f_tutorial_progress.gd.uid",
+    "bytes": 20,
+    "sha256": "4da21c0a31f6142ee1c48538ed820b8b35cf96b60eebc3ac40a1cbee5586d55a"
+  },
+  {
+    "path": "game/scripts/map_f_ui_icons.gd",
+    "bytes": 4658,
+    "sha256": "306eedbee9e791956ba017d0787017f9f1ae2bfa3e2c77186f683ec99f75093a"
+  },
+  {
+    "path": "game/scripts/map_f_ui_icons.gd.uid",
+    "bytes": 20,
+    "sha256": "889063eb7e5adc95a956bea6fcbbf3a5b0e1b9008633b8f955f124d950238301"
+  },
+  {
+    "path": "game/scripts/map_f_ui_layout.gd",
+    "bytes": 1246,
+    "sha256": "a24ca21fc6efd93f78d300f10d42d57659e5a8e95e51e655e80624289221eb75"
+  },
+  {
+    "path": "game/scripts/map_f_ui_layout.gd.uid",
+    "bytes": 20,
+    "sha256": "74ba447b0098e0a646df843630019471a1551ff1d9ff5c57e5ec229dae268bb8"
+  },
+  {
+    "path": "game/scripts/map_f_ui_theme.gd",
+    "bytes": 12840,
+    "sha256": "ec03cca27c515b5881a67b2814210b7c7d57a8a7a81e3ed9dbfd3c24adfc219d"
+  },
+  {
+    "path": "game/scripts/map_f_ui_theme.gd.uid",
+    "bytes": 19,
+    "sha256": "e4ff3a3e5eb29b2b483ea2ed35cde638cde326526a935632fdc3ec4d0f9a5b34"
+  },
+  {
+    "path": "game/scripts/map_f_unit_box_batches_r8.gd",
+    "bytes": 15000,
+    "sha256": "54468083a9121768d6b6a658594596d7a148c1cdcf9a368b86be804350cff644"
+  },
+  {
+    "path": "game/scripts/map_f_unit_box_batches_r8.gd.uid",
+    "bytes": 20,
+    "sha256": "e4734e82d160dd52969e3086a93c8022cd2d34dc2b6403f6a81aa647f64b9c32"
+  },
+  {
+    "path": "game/scripts/map_f_utility_cards.gd",
+    "bytes": 12682,
+    "sha256": "ecf04008daa8bfd5b6e5cd924c929e163c9f3b31bb8eca3700e56d92bf2f3920"
+  },
+  {
+    "path": "game/scripts/map_f_utility_cards.gd.uid",
+    "bytes": 20,
+    "sha256": "9747bd83d5320d95e5cd2a2556193393f29ef299ad438c94b42d1bce8af767e2"
+  },
+  {
+    "path": "game/scripts/map_f_utility_presentation.gd",
+    "bytes": 5601,
+    "sha256": "bb0e7f0a464277c5b054b64c9d615fd03b4a556e8dc4c42ce9ae5dd48d7ae694"
+  },
+  {
+    "path": "game/scripts/map_f_utility_presentation.gd.uid",
+    "bytes": 20,
+    "sha256": "042a9ea351cf83a88008b9dd10e4912efda9aa84a97a3bcac8b79ca6e67d73b5"
+  },
+  {
+    "path": "game/scripts/map_f_visual.gd",
+    "bytes": 51158,
+    "sha256": "9feb5749010960afbbc40dd34d5719ab2f4c96582d4120eb1c738c8f0ec39fde"
+  },
+  {
+    "path": "game/scripts/map_f_visual.gd.uid",
+    "bytes": 19,
+    "sha256": "b2b5f2ccf24a1d4a5bc1995a030243db0a0d1fac2fd3245d8f486e65ebc41466"
+  },
+  {
+    "path": "game/scripts/map_f_visual_bridge.gd",
+    "bytes": 55373,
+    "sha256": "b06e6f4dc97201984ecdf1333f83d7b737a1d65eab00bed17ff0cc6b1421f4ee"
+  },
+  {
+    "path": "game/scripts/map_f_visual_bridge.gd.uid",
+    "bytes": 19,
+    "sha256": "02dece3acc80101ab508fb17dad2e12fb93dc88f4dde5bbafb8e1388cb91b21b"
+  },
+  {
+    "path": "game/scripts/map_f_water_boundary_r8.gd",
+    "bytes": 2643,
+    "sha256": "470d74e22ea630f5e6851848053c7602e6338052b0828a4c114cffb377ca4a1a"
+  },
+  {
+    "path": "game/scripts/map_f_water_boundary_r8.gd.uid",
+    "bytes": 20,
+    "sha256": "f045c4458cd78bb04ae0c0b576041deac5b572b0d58ec71441ebf55cce3b0c2f"
+  },
+  {
+    "path": "game/scripts/map_f_west_mid_waterworks_connection.gd",
+    "bytes": 402,
+    "sha256": "2fbbba89822808c6dcc458506c300a468138d332a09672a761ba55e26b9d0af4"
+  },
+  {
+    "path": "game/scripts/map_f_west_mid_waterworks_connection.gd.uid",
+    "bytes": 19,
+    "sha256": "65df5f0f2091eeeb0f37354dcc158fe01d6f709a12e3393000380bef5082e247"
+  },
+  {
+    "path": "game/scripts/map_f_west_small_tidal_gate_connection.gd",
+    "bytes": 344,
+    "sha256": "24f313e60ae744bfdd6ba9b31efb5418d1ff26d1029641b8196da1963313566f"
+  },
+  {
+    "path": "game/scripts/map_f_west_small_tidal_gate_connection.gd.uid",
+    "bytes": 20,
+    "sha256": "53a7c9c5e97b4482e31110243b0887aeed8a69b1c5f4909f1ba894c0dd024f9d"
+  },
+  {
+    "path": "game/scripts/map_f_western_waterfront.gd",
+    "bytes": 8488,
+    "sha256": "87a6795db283c9e9b288e1dd6f2b92ef7b0c997e8a4ab0837a857aecd2155cb7"
+  },
+  {
+    "path": "game/scripts/map_f_western_waterfront.gd.uid",
+    "bytes": 19,
+    "sha256": "d5f691006372de1a911dd49e1805288b038b9cdf6452a0dbc7b4ba2e967fcc8c"
+  },
+  {
+    "path": "game/scripts/map_f_world_effects.gd",
+    "bytes": 4512,
+    "sha256": "f6e750fa4e158d65dc5a1d346f0621fa4e3ec051d421c614c9b2563ecffec447"
+  },
+  {
+    "path": "game/scripts/map_f_world_effects.gd.uid",
+    "bytes": 20,
+    "sha256": "3175ee171b5c0dfbbbd6ba741d74c9b48b58303ea2350b614b638a56d85e4c9c"
+  },
+  {
+    "path": "game/scripts/map_f_wuling_north_garden_lm28.gd",
+    "bytes": 4165,
+    "sha256": "5a274cc2eea52d9d76d660120697254760d88a1d0d81d69b451955e542d4d037"
+  },
+  {
+    "path": "game/scripts/map_f_wuling_north_garden_lm28.gd.uid",
+    "bytes": 20,
+    "sha256": "ada1e3915e372a24286507e485a2b978ce443367cd04515d53857c79b70183f6"
+  },
+  {
+    "path": "game/scripts/midgame_flow_preview.gd",
+    "bytes": 7810,
+    "sha256": "4a6df0920bc94a04517b8c4acdc1df5e4e836f4e31b5fdc92552331b8823a031"
+  },
+  {
+    "path": "game/scripts/midgame_flow_preview.gd.uid",
+    "bytes": 20,
+    "sha256": "99a9d3b7b66092a389c0c4d2b91eea0a6be38f0953387b12c223439ceb7dd1ed"
+  },
+  {
+    "path": "game/scripts/model_footprint_fit.gd",
+    "bytes": 4828,
+    "sha256": "9844751f752db9fa853feac763c31f24ed2aa349504b5ca05aeab9c598e7320e"
+  },
+  {
+    "path": "game/scripts/model_footprint_fit.gd.uid",
+    "bytes": 20,
+    "sha256": "cdbf8effabbd025b950fef14130c4d86d3d8a08960c5729bf84e851f8cde2353"
+  },
+  {
+    "path": "game/scripts/postgame_flow_preview.gd",
+    "bytes": 7037,
+    "sha256": "4a88ada005219b094a1413907373dadebfd37662a438a15d5744b9753e9e4cb5"
+  },
+  {
+    "path": "game/scripts/postgame_flow_preview.gd.uid",
+    "bytes": 20,
+    "sha256": "f4becfc1334a01e2eca0cc4a7a90d079ecf4efd124b8ef649686f4501013c3d8"
+  },
+  {
+    "path": "game/scripts/prelaunch_flow_preview.gd",
+    "bytes": 11565,
+    "sha256": "6b833aaa613e5389e1fe6ba4884a9cd9113e867b60d24438c8957a7d81f11b7c"
+  },
+  {
+    "path": "game/scripts/prelaunch_flow_preview.gd.uid",
+    "bytes": 20,
+    "sha256": "1e7c9c8551518961087e1416da2c6a95197b91b85fde18d52754844ab0a897ea"
+  },
+  {
+    "path": "game/scripts/region_site_kit_probe.gd",
+    "bytes": 9810,
+    "sha256": "25116096b994e626092d868ad65b7cab50c1c2036ad428c9d095271541ccf456"
+  },
+  {
+    "path": "game/scripts/region_site_kit_probe.gd.uid",
+    "bytes": 20,
+    "sha256": "be3f13e87e36bb212dfa3225a1cfd50ee8612ef58ed040c855989fd0a8da2e48"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_candidate_water.gd",
+    "bytes": 1232,
+    "sha256": "0151ef7255c39b3667394f13cb76d69d7ad508591392e4aefe8c1f8598cda60b"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_candidate_water.gd.uid",
+    "bytes": 19,
+    "sha256": "868a3a7b316ef7aa46cad8e00a6743feb2eed7369338a12f305da45e0120a69c"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_dense_planting.gd",
+    "bytes": 4348,
+    "sha256": "ae8ff63db2b4a8e29e0de9b82aa414aed96f5c2e34cddcaf25c3dfb8a1c54d36"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_dense_planting.gd.uid",
+    "bytes": 20,
+    "sha256": "ea4b82e77a1c49c8efed167cca4e44e5f78b8a079442c9f5ec53113b46ea9834"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_excavation.gd",
+    "bytes": 2965,
+    "sha256": "f52278eca158f3070d4e5aa70fd41e5f0f9cd8bfd75b290b5d43ebc2c8fdbd80"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_excavation.gd.uid",
+    "bytes": 20,
+    "sha256": "5d2035072922960b1cfc8b780006113e9880767e07c2399d113bc98c16ee872f"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_garden_layout.gd",
+    "bytes": 4114,
+    "sha256": "394a128659d21a874ee40e717fbe2200af00d49acfb9d079b84e374f94d1684e"
+  },
+  {
+    "path": "game/scripts/scheme1_ak_garden_layout.gd.uid",
+    "bytes": 20,
+    "sha256": "2120f2e2025f25da9d3f962f8b92405f3bc7fefdbdd86014de165370168a2b8f"
+  },
+  {
+    "path": "game/scripts/scheme1_al_excavation.gd",
+    "bytes": 1638,
+    "sha256": "87b0ed8a7a3aba103711645b0b673f4d984d8755bc8bc97218293eb213de1177"
+  },
+  {
+    "path": "game/scripts/scheme1_al_excavation.gd.uid",
+    "bytes": 18,
+    "sha256": "950799f429ecf363f5e0792b81f876f7fc37cc2e6ad24d6a392771ecdb44b4d9"
+  },
+  {
+    "path": "game/scripts/scheme1_al_garden_layout.gd",
+    "bytes": 3426,
+    "sha256": "b985c28b9ca65d6d1c186163b4cd6ff87fe130e07edd6a0481e0e436802e18a1"
+  },
+  {
+    "path": "game/scripts/scheme1_al_garden_layout.gd.uid",
+    "bytes": 20,
+    "sha256": "5fa179b0c63ffac7f60498696261a175dd9e5f1f7a404b15dd1e1b29e1b5160d"
+  },
+  {
+    "path": "game/scripts/scheme1_candidate_environment.gd",
+    "bytes": 2610,
+    "sha256": "2245ce727339b857d90811f73992fa3436aa49c4dfea67e013fca5673805fce3"
+  },
+  {
+    "path": "game/scripts/scheme1_candidate_environment.gd.uid",
+    "bytes": 20,
+    "sha256": "b1280120453cbb86ad06a0cbeb637565dbc4881669756dac3d6a01e96eb4abe7"
+  },
+  {
+    "path": "game/scripts/scheme1_garden_surface.gd",
+    "bytes": 4284,
+    "sha256": "0b12dfee591332339b239e21c08f406d3db8d735caba28727374e115cc210c28"
+  },
+  {
+    "path": "game/scripts/scheme1_garden_surface.gd.uid",
+    "bytes": 20,
+    "sha256": "419259dd07b95f1f6af6273b4ed0442605dbc051b6f81891507446ca099b1f09"
+  },
+  {
+    "path": "game/scripts/scheme1_scenery_filter.gd",
+    "bytes": 3417,
+    "sha256": "83df5dd39dc9ba0c4eb9f9cf00163adcdd8426c266c362d16a5eb5181b4e5bb0"
+  },
+  {
+    "path": "game/scripts/scheme1_scenery_filter.gd.uid",
+    "bytes": 20,
+    "sha256": "6596ac98fb2b54e96a9e14cd0ee4c4e34983f3293b7722800f72f10b5efb40cd"
+  },
+  {
+    "path": "game/scripts/typhoeus_staging.gd",
+    "bytes": 9072,
+    "sha256": "3f54363789d7656c0269ced891b67d4d91d1e6d932db9065f848f8ab9e637130"
+  },
+  {
+    "path": "game/scripts/typhoeus_staging.gd.uid",
+    "bytes": 19,
+    "sha256": "2f58535edff1894050d85f228a8539f9dc3859af24070476d760b7ef3615b944"
+  },
+  {
+    "path": "game/shaders/map_f_building_finish.gdshader",
+    "bytes": 2453,
+    "sha256": "54b522705b335f313653dee23be0407a1313f96d66f4a0eab2208bc3e1f115d3"
+  },
+  {
+    "path": "game/shaders/map_f_building_finish.gdshader.uid",
+    "bytes": 20,
+    "sha256": "46a49a1cd87212b0388d55b2c825e37223672fb183f42605eb933e6e53f2a401"
+  },
+  {
+    "path": "game/shaders/map_f_ground_pattern.gdshader",
+    "bytes": 1858,
+    "sha256": "c399f98fb8a5a81f7aa061f01b8a6bae29f0a32612634624587ab5ecb512a55e"
+  },
+  {
+    "path": "game/shaders/map_f_ground_pattern.gdshader.uid",
+    "bytes": 20,
+    "sha256": "7df1828b8b10ea565b4ff1a28127097a34d6ddeea0e29f2757a1aac3cc70e822"
+  },
+  {
+    "path": "game/shaders/map_f_ground_surface_r7.gdshader",
+    "bytes": 3795,
+    "sha256": "772fc6326a77a4b3d1a9475d02de0219448da37dd77b3f1b06706ccb493e9a9a"
+  },
+  {
+    "path": "game/shaders/map_f_ground_surface_r7.gdshader.uid",
+    "bytes": 19,
+    "sha256": "136e22c4c753b132004353822f1a978542feb4e845f432669c69cc1e8b3e3923"
+  },
+  {
+    "path": "game/shaders/map_f_regional_ground.gdshader",
+    "bytes": 3752,
+    "sha256": "e2cd5f1474a5f915146a8cf84db49c3be44346c5768e9a526f478058668b6254"
+  },
+  {
+    "path": "game/shaders/map_f_regional_ground.gdshader.uid",
+    "bytes": 20,
+    "sha256": "dac1c65d72acdbdef3cb7a6cb9f05ed32b10047ccce526623ea294ae2b97a41d"
+  },
+  {
+    "path": "game/shaders/map_f_road_surface.gdshader",
+    "bytes": 1914,
+    "sha256": "7b5107927d2a08654c95caa5eb354d5996761ebaafb0c2d4db1958623cc25e37"
+  },
+  {
+    "path": "game/shaders/map_f_road_surface.gdshader.uid",
+    "bytes": 20,
+    "sha256": "2874952b78b92683d18971c3e289b7c9a35c4fbaefdf9cf2bd5a7aa701b8cc2d"
+  },
+  {
+    "path": "game/shaders/map_f_scenic_cutaway.gdshader",
+    "bytes": 1177,
+    "sha256": "8a6c07c17984e32884038f7c78cd52de13d203e2048b8206f9c1187cb82cb5ef"
+  },
+  {
+    "path": "game/shaders/map_f_scenic_cutaway.gdshader.uid",
+    "bytes": 20,
+    "sha256": "f30fab0668bdfeb9c089c6de471758c0521a59ae9bea7447d8e7a0f2b0ace809"
+  },
+  {
+    "path": "game/shaders/map_f_scenic_water.gdshader",
+    "bytes": 1861,
+    "sha256": "71bd69e7b937eb86e2379fc7ff33aa16053547856d764067212c369df8c6b1cc"
+  },
+  {
+    "path": "game/shaders/map_f_scenic_water.gdshader.uid",
+    "bytes": 19,
+    "sha256": "b7a4976adb63ecafa2a95cedd00fd31d74c4b54f756176c693e70b526ede1a78"
+  },
+  {
+    "path": "game/shaders/map_f_water_surface_r8.gdshaderinc",
+    "bytes": 2350,
+    "sha256": "f2ccac24e5c29e79b8b82628d0adf004fecc4c0d7ad543f1b7d1a24f1709cd0e"
+  },
+  {
+    "path": "game/shaders/map_f_water_surface_r8.gdshaderinc.uid",
+    "bytes": 20,
+    "sha256": "980c83d4ec0b71b0749a11a8e5c463893229225dcd455f433c608f9b499ea1ec"
+  },
+  {
+    "path": "game/shaders/nature_r4_rock.gdshader",
+    "bytes": 856,
+    "sha256": "d839bff56941f5b9ad033bb1de18dea002365f91ab600da379d11ac731f19ff5"
+  },
+  {
+    "path": "game/shaders/nature_r4_rock.gdshader.uid",
+    "bytes": 20,
+    "sha256": "29b6946aedd35f7520d45c81b3b96b12f7e1b3231dce8b41f8e012581e3c7058"
+  },
+  {
+    "path": "game/shaders/scheme1_ak_candidate_water.gdshader",
+    "bytes": 1890,
+    "sha256": "aeacb8de08bdc25a5d6967a4c1af54f79a051f09646e5008e8ecbac4d7aa59e6"
+  },
+  {
+    "path": "game/shaders/scheme1_ak_candidate_water.gdshader.uid",
+    "bytes": 20,
+    "sha256": "43d9fe0660eea9153b7711ab9f0c06329deea994cf12d16018ca4c75cdc5c59d"
+  },
+  {
+    "path": "game/shaders/scheme1_candidate_ground.gdshader",
+    "bytes": 7327,
+    "sha256": "07e1d0d248b76876a79b7e34c2495b9f8f5d3fbf27976fd3401b863133abec3b"
+  },
+  {
+    "path": "game/shaders/scheme1_candidate_ground.gdshader.uid",
+    "bytes": 19,
+    "sha256": "14b86447379a06983a764e105bf35d5ae52cdf64fa35a7dbedce6feceec7d443"
+  }
+]

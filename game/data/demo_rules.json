@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "board": {
+    "normal_per_function": 4,
+    "large_property_count": 11,
+    "functions": ["CARD_SHOP", "BANK", "EVENT", "REWARD", "CARD_SHOP", "BANK", "EVENT", "PENALTY", "MYSTERY", "TRANSIT"],
+    "junctions": {
+      "14": [15, 22],
+      "42": [43, 50]
+    }
+  },
+  "economy": {
+    "starting_cash": 5000,
+    "starting_bank": 1000,
+    "start_grant": 250,
+    "max_rounds": 12
+  },
+  "roster": [
+    {"name": "陈千语", "human": true, "profile": "RR01"},
+    {"name": "佩丽卡", "human": false, "profile": "RR03"},
+    {"name": "提弗洛斯", "human": false, "profile": "RR12"},
+    {"name": "管理员", "human": false, "profile": "RR16"}
+  ],
+  "cards": [
+    {"id": "shield", "name": "护盾卡", "price": 300, "description": "下一次应付租金为0", "effect": "shield"},
+    {"id": "crew", "name": "施工卡", "price": 360, "description": "当前自己地产免费加盖1级", "effect": "crew"},
+    {"id": "boost", "name": "涨价卡", "price": 420, "description": "下一次收租提高50%", "effect": "boost"},
+    {"id": "remote_die", "name": "遥控骰子", "price": 400, "description": "指定自己下一次掷骰点数（项目灰模：1–6）", "effect": "remote_die"},
+    {"id": "super_die", "name": "超级骰子", "price": 520, "description": "指定自己下一次掷骰点数（项目灰模：1–12）", "effect": "super_die"},
+    {"id": "roadblock", "name": "路障卡", "price": 380, "description": "在当前节点后6格内放置一次性路障（项目灰模）", "effect": "roadblock"},
+    {"id": "portal", "name": "随意门", "price": 460, "description": "在任一空闲功能节点布设一次性随意门；踩中后随机跃迁并消耗（项目灰模）", "effect": "portal"},
+    {"id": "pickup", "name": "拾取卡", "price": 440, "description": "从5格内对手的手牌随机取得一张（项目灰模）", "effect": "pickup"},
+    {"id": "audit", "name": "查账卡", "price": 160, "description": "指定任一对手，取得其现金的15%（项目灰模）", "effect": "audit"},
+    {"id": "free", "name": "免费卡", "price": 300, "description": "租金达到500时可免除该笔现金付款（项目灰模）", "effect": "free"},
+    {"id": "equalize_pair", "name": "均贫卡", "price": 220, "description": "与5格内一名活跃玩家平均现金；奇数余款归较小玩家ID（项目灰模）", "effect": "equalize_pair"},
+    {"id": "equalize_all", "name": "均富卡", "price": 420, "description": "全体活跃玩家平均现金；余款按玩家ID顺序分配（项目灰模）", "effect": "equalize_all"},
+    {"id": "machine_worker", "name": "机器工人卡", "price": 220, "description": "5格内一处己方已建地产免费升1级（项目灰模）", "effect": "machine_worker"},
+    {"id": "remodel", "name": "改建卡", "price": 220, "description": "5格内一处已建大型地产改为另一种功能类型，保留产权与等级（项目灰模）", "effect": "remodel"},
+    {"id": "force_purchase", "name": "购地卡", "price": 300, "description": "按灰模市价接管5格内对手地产，连同建筑取得；市价公式为项目灰模参数", "effect": "force_purchase"},
+    {"id": "swap_houses", "name": "换屋卡", "price": 240, "description": "交换5格内己方与对手普通地产的建筑等级／租金；土地归属不变（项目灰模）", "effect": "swap_houses"},
+    {"id": "engineering_truck", "name": "工程车卡", "price": 180, "description": "绑定下一次正常移动前6步；相邻2级以上普通房屋每块降1级（项目灰模）", "effect": "engineering_truck"}
+  ],
+  "research": {
+    "recipes": [
+      {"card_id": "shield", "min_level": 1, "cost": 60, "owner_turns": 2},
+      {"card_id": "crew", "min_level": 2, "cost": 100, "owner_turns": 3},
+      {"card_id": "remote_die", "min_level": 3, "cost": 160, "owner_turns": 4}
+    ]
+  },
+  "events": [
+    {
+      "id": "field_assistance",
+      "title": "现场支援委托",
+      "choices": [
+        {"id": "send_crew", "label": "派遣施工组", "cash_delta": -180, "grant_card": "crew"},
+        {"id": "file_report", "label": "提交现场报告", "cash_delta": 120},
+        {"id": "accept_liaison", "label": "接受联络员随行", "cash_delta": 0, "attach_divine": "FORTUNE", "owner_turns": 2}
+      ]
+    },
+    {
+      "id": "equipment_recovery",
+      "title": "设备回收处置",
+      "choices": [
+        {"id": "secure_equipment", "label": "支付检修费", "cash_delta": -220, "grant_card": "shield"},
+        {"id": "sell_scrap", "label": "出售可用零件", "cash_delta": 160}
+      ]
+    },
+    {
+      "id": "road_dog_detour",
+      "title": "路面犬类干扰",
+      "event_type": "NPC_ENCOUNTER",
+      "npc_tag": "DOG",
+      "negative_component": true,
+      "choices": [
+        {"id": "take_detour", "label": "绕行并处理阻碍", "cash_delta": -180},
+        {"id": "request_clearance", "label": "请求现场清障", "cash_delta": -100}
+      ]
+    }
+  ]
+}

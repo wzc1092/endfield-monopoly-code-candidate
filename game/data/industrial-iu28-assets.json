@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "production": "game/scripts/map_f_industrial_style_iu28.gd",
+  "editable_source": "assets_source/industrial_iu28/industrial_assets.blend",
+  "construction": "Independent Blender geometry by project; no downloaded image used as a texture",
+  "design_contract": "research/industrial-unification-20261028/design/design-freeze.md",
+  "reference_register": "research/industrial-unification-20261028/references/equipment-references.json",
+  "assets": [
+    {
+      "id": "thermal_bank",
+      "path": "game/assets/environment/industrial_iu28/thermal_bank.glb",
+      "bytes": 525648,
+      "sha256": "31b02d13f0f639c38c097663cbf98a4419b53281aa0aa65b1e9c4f8590484661",
+      "triangles": 9340,
+      "materials": 6,
+      "size_xyz_m": [
+        1.5,
+        2.6,
+        1.5
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": "thermal-bank"
+    },
+    {
+      "id": "refinery",
+      "path": "game/assets/environment/industrial_iu28/refinery.glb",
+      "bytes": 365780,
+      "sha256": "63b7bc365c787e97bd7c83c517b71bb7c040db73f18b4f44bfb6e9cb67f0eb32",
+      "triangles": 5280,
+      "materials": 7,
+      "size_xyz_m": [
+        1.6,
+        3.3,
+        1.6
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": "refinery"
+    },
+    {
+      "id": "electric_miner",
+      "path": "game/assets/environment/industrial_iu28/electric_miner.glb",
+      "bytes": 576188,
+      "sha256": "e930e1075ef1ebbac96155bedbd8393acd46f99743ef8517b30f5b0e45663ff9",
+      "triangles": 9760,
+      "materials": 6,
+      "size_xyz_m": [
+        2.3,
+        2.7,
+        2.3
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": "electric-miner"
+    },
+    {
+      "id": "shredder",
+      "path": "game/assets/environment/industrial_iu28/shredder.glb",
+      "bytes": 438828,
+      "sha256": "1bb1eaa480bbe6f1107ed2dda85a3736791d353587151b4d6a74e20f84615bb9",
+      "triangles": 6688,
+      "materials": 6,
+      "size_xyz_m": [
+        2.2,
+        1.648448,
+        1.6
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": "shredder"
+    },
+    {
+      "id": "power_pylon",
+      "path": "game/assets/environment/industrial_iu28/power_pylon.glb",
+      "bytes": 213264,
+      "sha256": "39e59ad54cacd3905a65095f3af520b5c701866c1726f34bbe0ff3d17f25caad",
+      "triangles": 3192,
+      "materials": 6,
+      "size_xyz_m": [
+        1.2,
+        2.5,
+        0.66
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": "power-pylon"
+    },
+    {
+      "id": "low_conveyor",
+      "path": "game/assets/environment/industrial_iu28/low_conveyor.glb",
+      "bytes": 267060,
+      "sha256": "7971e12f6ba5d6fd91eca0de8878136f4de8caaa6cfeca8f46be8ca4f0e980dd",
+      "triangles": 3860,
+      "materials": 5,
+      "size_xyz_m": [
+        3.2,
+        0.85,
+        0.85
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": "conveyor"
+    },
+    {
+      "id": "service_cabin",
+      "path": "game/assets/environment/industrial_iu28/service_cabin.glb",
+      "bytes": 324372,
+      "sha256": "2139eba972dd023afebedd91d53ebe296f2a03e451f8ea0b2b68d3f2b6d9d9b0",
+      "triangles": 4508,
+      "materials": 7,
+      "size_xyz_m": [
+        2.2,
+        2.0,
+        1.6
+      ],
+      "fact_type": "project_adaptation",
+      "reference_id": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "build_id": "RC-20261101-M2",
+  "version": "0.4.1",
+  "status": "INDUSTRIAL_REBUILD_INTERNAL_PLAYTEST",
+  "visual_baseline": "DUALCITY-NINE-AL-AM-AN-QUAY-GREENWAY-PRODUCTION",
+  "character_status": "R6_EXPRESSIVE_WALK_8_LOD_24_PATHS_PASSED",
+  "map_baseline": "MAP-F-V3-COMPLETE-BOARD",
+  "distribution": "LOCAL_INTERNAL_ONLY",
+  "human_playtest": "NOT_RUN",
+  "active_verification": "IU28_SCENE_AND_GAMEPLAY_CHECKS",
+  "production_decision": "docs/决策/20261028-整片工业区统一改造与新版试玩包.md",
+  "verification_receipt": "docs/交接/20261028-整片工业区统一改造交付.md",
+  "fullmatch_scope": "SEE_LINKED_RECEIPT",
+  "parent_build_id": "IU28-20261028-R4",
+  "local_patch": "PARTIAL_DISPLAY_OPTIONS_PRESERVE_EXISTING_VALUES"
+}

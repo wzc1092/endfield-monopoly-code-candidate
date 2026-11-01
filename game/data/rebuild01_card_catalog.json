@@ -1,0 +1,136 @@
+{
+  "schema": "rebuild01-card-catalog/1",
+  "shop_copies": 4,
+  "classification": "PROJECT_ADAPTATION",
+  "definitions": [
+    {
+      "card_id": "REMOTE_DIE",
+      "name_zh": "遥控骰",
+      "price": 800,
+      "price_status": "CURRENT_PROJECT_CONFIG_PRESERVED_NOT_ORIGINAL_FACT"
+    },
+    {
+      "card_id": "SUPER_DIE",
+      "name_zh": "超级骰",
+      "price": 1200,
+      "price_status": "CURRENT_PROJECT_CONFIG_PRESERVED_NOT_ORIGINAL_FACT"
+    },
+    {
+      "card_id": "MACHINE_WORKER",
+      "name_zh": "机器工人",
+      "price": 1500,
+      "price_status": "CURRENT_PROJECT_CONFIG_PRESERVED_NOT_ORIGINAL_FACT"
+    },
+    {
+      "card_id": "FREE",
+      "name_zh": "免费",
+      "price": 1000,
+      "price_status": "CURRENT_PROJECT_CONFIG_PRESERVED_NOT_ORIGINAL_FACT"
+    },
+    {
+      "card_id": "PRICE_HIKE",
+      "name_zh": "涨价",
+      "price": 1200,
+      "price_status": "CURRENT_PROJECT_CONFIG_PRESERVED_NOT_ORIGINAL_FACT"
+    },
+    {
+      "card_id": "PORTAL",
+      "name_zh": "随意门",
+      "price": 1400,
+      "price_status": "CURRENT_PROJECT_CONFIG_PRESERVED_NOT_ORIGINAL_FACT"
+    },
+    {
+      "card_id": "TURTLE",
+      "name_zh": "乌龟",
+      "price": 1400,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "REVERSE",
+      "name_zh": "转向",
+      "price": 800,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "STAY",
+      "name_zh": "停留",
+      "price": 1000,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "PURCHASE",
+      "name_zh": "购地",
+      "price": 2400,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "SWAP_HOUSE",
+      "name_zh": "换屋",
+      "price": 1600,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "CONVERT_LARGE",
+      "name_zh": "改建",
+      "price": 1800,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "INVITE_GOD",
+      "name_zh": "请神",
+      "price": 1400,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "DISMISS_GOD",
+      "name_zh": "送神",
+      "price": 1000,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "DIVINE_FAVOR",
+      "name_zh": "神眷",
+      "price": 2600,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "HIBERNATE",
+      "name_zh": "冬眠",
+      "price": 2000,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "SLEEPWALK",
+      "name_zh": "梦游",
+      "price": 1800,
+      "price_status": "PROJECT_CANDIDATE"
+    },
+    {
+      "card_id": "RECOVERY",
+      "name_zh": "恢复",
+      "price": 1000,
+      "price_status": "PROJECT_CANDIDATE"
+    }
+  ],
+  "normal_copies": 8,
+  "enabled": [
+    "REMOTE_DIE",
+    "SUPER_DIE",
+    "MACHINE_WORKER",
+    "FREE",
+    "PRICE_HIKE",
+    "PORTAL",
+    "TURTLE",
+    "REVERSE",
+    "STAY",
+    "INVITE_GOD",
+    "DISMISS_GOD",
+    "RECOVERY",
+    "PURCHASE",
+    "SWAP_HOUSE",
+    "CONVERT_LARGE",
+    "DIVINE_FAVOR",
+    "HIBERNATE",
+    "SLEEPWALK"
+  ]
+}
