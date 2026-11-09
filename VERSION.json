@@ -1,0 +1,12 @@
+{
+  "version": "0.4.1",
+  "build_id": "RC-20261101-M2",
+  "release_tag": "v0.4.1-m2",
+  "parent_build_id": "IU28-20261028-R4",
+  "release_date": "2026-11-09",
+  "prerelease": true,
+  "distribution": "PRIVATE_CODE_ONLY",
+  "assets_included": false,
+  "standalone": false,
+  "video_url": "https://www.bilibili.com/video/BV1LmWJ6LEjg/"
+}
