@@ -22,20 +22,32 @@
 - 神明效果与 2v2 组队机制。
 - 本地存档恢复、结算与重新开局。
 
-## 下载与版本
+## 直接下载游玩（Windows）
+
+**[下载完整 Windows 试玩包](https://github.com/wzc1092/endfield-monopoly-code-candidate/releases/download/v0.4.1-m2/EndfieldMonopoly-0.4.1-RC20261101-M2-Windows-local.zip)**（约 639 MB，ZIP 压缩包）。
+
+1. 下载后完整解压。
+2. 进入 `EndfieldMonopoly-M2` 文件夹，运行 `EndfieldMonopoly.exe` 或 `StartGame.cmd`。
+3. 保留同目录的 `EndfieldMonopoly.pck`；它包含游戏运行所需的模型、贴图、界面、声音等资源。
+
+这是解压即玩的便携试玩包，不需要安装 Godot，也不需要自行寻找运行素材。无需安装向导，不能单独拿走 EXE。
+
+从标题进入开始对局，选择配置和四名角色；人类回合可先用牌，再用 GO 推进移动，按地点提示处理地产、卡牌或服务。结算后可返回准备并重开。
+
+## 源码与版本
 
 到 [Releases](https://github.com/wzc1092/endfield-monopoly-code-candidate/releases) 下载本版源码归档及校验文件；更新内容见 [CHANGELOG.md](CHANGELOG.md)。
 
-本仓库是**不含素材的源码交付**，包含项目配置、脚本、着色器、运行数据及必要根场景。未提供可直接运行的 Windows 游戏包。模型、贴图、角色、音频、UI 图片等素材不在仓库内，资源路径清单见 [ASSET-REQUIREMENTS.json](ASSET-REQUIREMENTS.json)。
+本仓库的 Git 源码与源码 ZIP 包含项目配置、脚本、着色器、运行数据及必要根场景；源码部分不含素材。**完整 Windows 试玩包另附在 Releases，已经包含运行素材。** 资源路径清单见 [ASSET-REQUIREMENTS.json](ASSET-REQUIREMENTS.json)。
 
-## 打开工程
+## 修改源码／打开工程
 
 1. 安装 Godot 4.7.2。
 2. 在你拥有相应使用权限的本地环境中，准备资源清单要求的素材，放入 `game/assets/`，保持原有相对路径。
 3. 用 Godot 打开 `game/project.godot`，等待导入。
 4. 运行主场景 `game/map_f_playable.tscn`。
 
-**仅下载本仓库会因缺少素材而加载失败。** 导出要求与静音测试说明见 [BUILD.md](BUILD.md)。
+**仅运行 Git 源码需要自备素材；直接游玩请下载上方完整 Windows 包。** 导出要求与静音测试说明见 [BUILD.md](BUILD.md)。
 
 ## 当前状态
 

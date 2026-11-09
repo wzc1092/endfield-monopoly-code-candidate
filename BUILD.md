@@ -1,5 +1,9 @@
 # 打开、运行与导出
 
+## 直接游玩
+
+无需 Godot。到 Releases 下载完整 Windows ZIP，全部解压后运行 `EndfieldMonopoly-M2/EndfieldMonopoly.exe`，保留同目录 PCK。PCK 已包含运行素材；以下编辑器步骤仅适用于修改源码。
+
 ## 环境
 
 - Godot 4.7.2；工程配置采用 GL Compatibility 渲染器。
