@@ -5,10 +5,13 @@
   "parent_build_id": "IU28-20261028-R4",
   "release_date": "2026-11-09",
   "prerelease": true,
-  "distribution": "PRIVATE_SOURCE_AND_WINDOWS_PLAYTEST",
+  "distribution": "MIT_SOURCE_PUBLICATION_PENDING",
   "video_url": "https://www.bilibili.com/video/BV1LmWJ6LEjg/",
   "windows_package": "EndfieldMonopoly-0.4.1-RC20261101-M2-Windows-local.zip",
   "windows_package_includes_runtime_assets": true,
   "windows_package_runs_without_godot": true,
-  "source_assets_included": false
+  "source_assets_included": false,
+  "source_license": "MIT",
+  "public_windows_package_available": false,
+  "publication_prepared_at": "2026-11-14"
 }
